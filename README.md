@@ -27,7 +27,11 @@ The desk footage shows a round opening near the front-left corner of the wooden 
 
 ## Desk asset inventory
 
-The inventory has **29 entries**. The first **18 assets** had Newton interaction tests in the Complete pipeline’s final run. **13 passed and 5 failed.** The next **3 assets** had a separate scene gravity check. The final **8 entries** were unidentified and excluded from testing.
+### Statistics of the scene
+
+We built **21 assets**. Of those, **13 passed** the Complete pipeline’s final Newton interaction benchmark, **5 failed**, and **3 support assets** only went through a gravity check.
+
+The table has **29 rows** because it also lists **8 uncertain entries** from the footage that were excluded from reconstruction.
 
 [Download the Complete pipeline USD package](https://github.com/robotsimguy/generation-with-newton/releases/download/desk-experiment-round-3/complete-pipeline-final-desk-usd.zip)
 
