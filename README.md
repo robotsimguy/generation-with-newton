@@ -27,39 +27,41 @@ The desk footage shows a round opening near the front-left corner of the wooden 
 
 ## Desk asset inventory
 
-All three pipelines reconstructed the 21 identified assets. The eight unidentified entries have tentative labels based on the footage and were excluded as standalone assets.
+All three pipelines reconstructed the 21 identified assets. In the Complete pipeline’s final Newton run, **13 passed their assigned interaction tests**, **5 failed**, and **3 support assets** had a separate scene gravity check. The eight unidentified entries were excluded as standalone assets.
 
-| Asset name | Identified | Reconstructed |
-| --- | --- | --- |
-| Carbon-pattern tabletop | Yes | Yes |
-| Overhead black framed riser | Yes | Yes |
-| Wood organizer base and upright | Yes | Yes |
-| Removable wide wooden phone ledge | Yes | Yes |
-| Narrow wooden stand panel | Yes | Yes |
-| Smartphone | Yes | Yes |
-| Black band with two padded ends | Yes | Yes |
-| Flat silver rectangular accessory | Yes | Yes |
-| Dark rectangular shallow case | Yes | Yes |
-| Chrome-and-black rounded accessory | Yes | Yes |
-| White magnetic power bank | Yes | Yes |
-| White charging case handled with earbuds | Yes | Yes |
-| Second white earbud case | Yes | Yes |
-| Earbud 1 | Yes | Yes |
-| Earbud 2 | Yes | Yes |
-| White teardrop tag | Yes | Yes |
-| Black folding sunglasses | Yes | Yes |
-| Black flap pouch | Yes | Yes |
-| Gold wire ornament | Yes | Yes |
-| White ornament on round foot | Yes | Yes |
-| Translucent blue desktop container | Yes | Yes |
-| Document on riser | Unidentified (uncertain) | No |
-| Clear riser clip | Unidentified (uncertain) | No |
-| Narrow stand foot or cleat | Unidentified (uncertain) | No |
-| Dark narrow piece | Unidentified (uncertain) | No |
-| Silver dual-opening component | Unidentified (uncertain) | No |
-| Light cleaning cloth | Unidentified (uncertain) | No |
-| Gray rolled sleeve or pouch | Unidentified (uncertain) | No |
-| Dark rectangular placard | Unidentified (uncertain) | No |
+[Download the Complete pipeline USD package](https://github.com/robotsimguy/generation-with-newton/releases/download/desk-experiment-round-3/complete-pipeline-final-desk-usd.zip)
+
+| Asset name | Identified | Reconstructed | Complete pipeline · Newton round 3 |
+| --- | --- | --- | --- |
+| Carbon-pattern tabletop | Yes | Yes | Gravity step passed |
+| Overhead black framed riser | Yes | Yes | Gravity step passed |
+| Wood organizer base and upright | Yes | Yes | Gravity step passed |
+| Removable wide wooden phone ledge | Yes | Yes | Fail (grasp) |
+| Narrow wooden stand panel | Yes | Yes | Fail (grasp) |
+| Smartphone | Yes | Yes | **Pass** |
+| Black band with two padded ends | Yes | Yes | Fail (grasp) |
+| Flat silver rectangular accessory | Yes | Yes | **Pass** |
+| Dark rectangular shallow case | Yes | Yes | **Pass** |
+| Chrome-and-black rounded accessory | Yes | Yes | **Pass** |
+| White magnetic power bank | Yes | Yes | **Pass** |
+| White charging case handled with earbuds | Yes | Yes | **Pass** |
+| Second white earbud case | Yes | Yes | **Pass** |
+| Earbud 1 | Yes | Yes | **Pass** |
+| Earbud 2 | Yes | Yes | **Pass** |
+| White teardrop tag | Yes | Yes | **Pass** |
+| Black folding sunglasses | Yes | Yes | **Pass** |
+| Black flap pouch | Yes | Yes | **Pass** |
+| Gold wire ornament | Yes | Yes | Fail (grasp) |
+| White ornament on round foot | Yes | Yes | Fail (grasp) |
+| Translucent blue desktop container | Yes | Yes | **Pass** |
+| Document on riser | Unidentified (uncertain) | No | Excluded |
+| Clear riser clip | Unidentified (uncertain) | No | Excluded |
+| Narrow stand foot or cleat | Unidentified (uncertain) | No | Excluded |
+| Dark narrow piece | Unidentified (uncertain) | No | Excluded |
+| Silver dual-opening component | Unidentified (uncertain) | No | Excluded |
+| Light cleaning cloth | Unidentified (uncertain) | No | Excluded |
+| Gray rolled sleeve or pouch | Unidentified (uncertain) | No | Excluded |
+| Dark rectangular placard | Unidentified (uncertain) | No | Excluded |
 
 ## Original one-round comparison
 
