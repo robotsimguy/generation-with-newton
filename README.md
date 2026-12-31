@@ -2,6 +2,16 @@
 
 `m_experiments` compares three approaches to reconstructing a desk scene and improving its SimReady assets with Newton physics feedback.
 
+## Statistics of the scene
+
+*Complete pipeline, final Newton run*
+
+We built 21 assets. Of those, 13 passed the Newton interaction tests, 5 failed, and 3 support assets only went through a gravity check. The 13 is the number that passed the interaction benchmark.
+
+The table has 29 rows because it also lists 8 uncertain entries from the footage that were excluded from reconstruction.
+
+[View the asset inventory table](#desk-asset-inventory)
+
 ## Desk asset pass rates by feedback round
 
 Percentage of desk assets passing **all assigned interaction tests**. Each pipeline had 18 interaction-tested assets. The baseline is each pipeline’s initial build. Each feedback round builds on the previous one.
@@ -26,12 +36,6 @@ The desk footage shows a round opening near the front-left corner of the wooden 
 ![The circled hole in the source footage is a ring over solid wood in the Complete pipeline’s round 3 render](design/wood-organizer-missing-hole.jpg)
 
 ## Desk asset inventory
-
-### Statistics of the scene
-
-We built **21 assets**. Of those, **13 passed** the Complete pipeline’s final Newton interaction benchmark, **5 failed**, and **3 support assets** only went through a gravity check.
-
-The table has **29 rows** because it also lists **8 uncertain entries** from the footage that were excluded from reconstruction.
 
 [Download the Complete pipeline USD package](https://github.com/robotsimguy/generation-with-newton/releases/download/desk-experiment-round-3/complete-pipeline-final-desk-usd.zip)
 
