@@ -27,15 +27,12 @@ The desk footage shows a round opening near the front-left corner of the wooden 
 
 ## Desk asset inventory
 
-All three pipelines reconstructed the 21 identified assets. In the Complete pipeline’s final Newton run, **13 passed their assigned interaction tests**, **5 failed**, and **3 support assets** had a separate scene gravity check. The eight unidentified entries were excluded as standalone assets.
+The inventory has **29 entries**. The first **18 assets** had Newton interaction tests in the Complete pipeline’s final run. **13 passed and 5 failed.** The next **3 assets** had a separate scene gravity check. The final **8 entries** were unidentified and excluded from testing.
 
 [Download the Complete pipeline USD package](https://github.com/robotsimguy/generation-with-newton/releases/download/desk-experiment-round-3/complete-pipeline-final-desk-usd.zip)
 
 | Asset name | Identified | Reconstructed | Complete pipeline · Newton round 3 |
 | --- | --- | --- | --- |
-| Carbon-pattern tabletop | Yes | Yes | Gravity step passed |
-| Overhead black framed riser | Yes | Yes | Gravity step passed |
-| Wood organizer base and upright | Yes | Yes | Gravity step passed |
 | Removable wide wooden phone ledge | Yes | Yes | Fail (grasp) |
 | Narrow wooden stand panel | Yes | Yes | Fail (grasp) |
 | Smartphone | Yes | Yes | **Pass** |
@@ -54,6 +51,9 @@ All three pipelines reconstructed the 21 identified assets. In the Complete pipe
 | Gold wire ornament | Yes | Yes | Fail (grasp) |
 | White ornament on round foot | Yes | Yes | Fail (grasp) |
 | Translucent blue desktop container | Yes | Yes | **Pass** |
+| Carbon-pattern tabletop | Yes | Yes | Gravity step passed |
+| Overhead black framed riser | Yes | Yes | Gravity step passed |
+| Wood organizer base and upright | Yes | Yes | Gravity step passed |
 | Document on riser | Unidentified (uncertain) | No | Excluded |
 | Clear riser clip | Unidentified (uncertain) | No | Excluded |
 | Narrow stand foot or cleat | Unidentified (uncertain) | No | Excluded |
