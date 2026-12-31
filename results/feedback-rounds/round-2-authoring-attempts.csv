@@ -1,0 +1,4 @@
+attempt,stage,disposition,reason,measured_verdict
+1,USD authoring,Rejected before freeze,"Bracket bounds were NumPy float32 values, causing an OpenUSD Gf.Vec3f argument error.",No simulation ran.
+2,USD authoring,Rejected before freeze,"Lens hull points were still NumPy float32 values, causing an OpenUSD Gf.Vec3f argument error.",No simulation ran.
+3,USD authoring,Frozen round 2,Converted all affected geometry arrays to float before USD serialization. Full scene and references resolved in static validation.,Brev standard test used this freeze.

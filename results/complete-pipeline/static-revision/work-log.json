@@ -1,0 +1,8 @@
+{
+  "wall_s": 41.3,
+  "edit_rounds": 1,
+  "asset_count": 6,
+  "recorded_utc": "2026-12-31T02:34:37.830914+00:00",
+  "stage": "complete-pipeline/static-revision/scene.usd",
+  "mapping": "complete-pipeline/static-revision/mapping.csv"
+}

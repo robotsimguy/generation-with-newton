@@ -1,0 +1,19 @@
+{
+  "import": "pass",
+  "rigid_body_count": 24,
+  "particle_count": 462,
+  "import_warnings": [
+    "/World/glasses_wrap/Visual/PouchShell: physics:surfaceThickness has moved off the material and is deprecated; author physics:thicknesses on the simulation geometry with physics:thicknesses:elementType instead."
+  ],
+  "gravity_integrator": "discrete",
+  "rigid_gravity": "pass",
+  "rigid_solver_warnings": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

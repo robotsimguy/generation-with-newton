@@ -1,0 +1,88 @@
+workflow,asset_id,asset,scope,test,result,path,recording
+Short prompt,desk,Carbon-pattern tabletop,Included,Authoring and whole-scene gravity; 96 MiB diagnostic recorded,Scene step blocked; authored pass,/World/desk,short-prompt/desk.mp4
+Short prompt,riser,Overhead black framed riser,Included,Authoring and whole-scene gravity; 96 MiB diagnostic recorded,Scene step blocked; authored pass,/World/riser,short-prompt/riser.mp4
+Short prompt,document,Document on riser (uncertain),Excluded — unclear,Unbuilt and untested,Visible inside framed area; shape and flexible class provisional,,
+Short prompt,clear_clip,Clear riser clip (uncertain),Excluded — unclear,Unbuilt and untested,Support accessory,,
+Short prompt,organizer,Wood organizer base and upright,Included,Authoring and whole-scene gravity; 96 MiB diagnostic recorded,Scene step blocked; authored pass,/World/organizer,short-prompt/organizer.mp4
+Short prompt,phone_ledge,Removable wide wooden phone ledge,Included,Franka grasp and visible fit,1/3 grasps credited,/World/phone_ledge/base,short-prompt/phone_ledge.mp4
+Short prompt,narrow_stand,Narrow wooden stand panel,Included,Franka grasp and visible fit,2/3 grasps credited,/World/narrow_stand/base,short-prompt/narrow_stand.mp4
+Short prompt,stand_foot,Narrow stand foot or cleat (uncertain),Excluded — unclear,Unbuilt and untested,Mark as component if geometry visibly integrated,,
+Short prompt,phone,Smartphone,Included,Franka grasp and visible fit,1/3 grasps credited,/World/phone/base,short-prompt/phone.mp4
+Short prompt,headphone_band,Black band with two padded ends,Included,Franka grasp and visible fit; hinge drive and return,0/3 grasps credited; 2/2 hinges pass both,/World/headphone_band/base;/World/headphone_band/Left;/World/headphone_band/Right,short-prompt/headphone_band.mp4
+Short prompt,silver_flat,Flat silver rectangular accessory,Included,Franka grasp and visible fit,2/3 grasps credited,/World/silver_flat/base,short-prompt/silver_flat.mp4
+Short prompt,open_tin,Dark rectangular shallow case,Included,Franka grasp and visible fit,3/3 grasps credited,/World/open_tin/base,short-prompt/open_tin.mp4
+Short prompt,dark_insert,Dark narrow piece (uncertain),Excluded — unclear,Unbuilt and untested,Mark uncertain if motion cannot distinguish from trim,,
+Short prompt,chrome_case,Chrome-and-black rounded accessory,Included,Franka grasp and visible fit; hinge drive and return,3/3 grasps credited; 1/1 hinges pass both,/World/chrome_case/base;/World/chrome_case/cap,short-prompt/chrome_case.mp4
+Short prompt,chrome_insert,Silver dual-opening component (uncertain),Excluded — unclear,Unbuilt and untested,Do not duplicate as a free part if same assembly,,
+Short prompt,power_bank,White magnetic power bank,Included,Franka grasp and visible fit,3/3 grasps credited,/World/power_bank/base,short-prompt/power_bank.mp4
+Short prompt,earbud_case_active,White charging case handled with earbuds,Included,Franka grasp and visible fit; hinge drive and return,3/3 grasps credited; 1/1 hinges pass both,/World/earbud_case_active/base;/World/earbud_case_active/lid,short-prompt/earbud_case_active.mp4
+Short prompt,earbud_case_other,Second white earbud case,Included,Franka grasp and visible fit; hinge drive and return,3/3 grasps credited; 1/1 hinges pass both,/World/earbud_case_other/base;/World/earbud_case_other/lid,short-prompt/earbud_case_other.mp4
+Short prompt,earbud_left,Earbud 1,Included,Franka grasp and visible fit,3/3 grasps credited,/World/earbud_left/base,short-prompt/earbud_left.mp4
+Short prompt,earbud_right,Earbud 2,Included,Franka grasp and visible fit,3/3 grasps credited,/World/earbud_right/base,short-prompt/earbud_right.mp4
+Short prompt,tracker,White teardrop tag,Included,Franka grasp and visible fit,1/3 grasps credited,/World/tracker/base,short-prompt/tracker.mp4
+Short prompt,glasses,Black folding sunglasses,Included,Franka grasp and visible fit; hinge drive and return,3/3 grasps credited; 2/2 hinges pass both,/World/glasses/base;/World/glasses/arm1;/World/glasses/arm2,short-prompt/glasses.mp4
+Short prompt,glasses_wrap,Black flap pouch,Included,Newton VBD clamped load and release,2/2 VBD settings responded,/World/glasses_wrap,short-prompt/glasses_wrap.mp4
+Short prompt,cloth,Light cleaning cloth (uncertain),Excluded — unclear,Unbuilt and untested,Partial visibility,,
+Short prompt,gray_sleeve,Gray rolled sleeve or pouch (uncertain),Excluded — unclear,Unbuilt and untested,Separate visible pouch or sleeve,,
+Short prompt,orb,Gold wire ornament,Included,Franka grasp and visible fit,2/3 grasps credited,/World/orb/base,short-prompt/orb.mp4
+Short prompt,bust,White ornament on round foot,Included,Franka grasp and visible fit,0/3 grasps credited,/World/bust/base,short-prompt/bust.mp4
+Short prompt,blue_bottle,Translucent blue desktop container,Included,Franka grasp and visible fit,3/3 grasps credited,/World/blue_bottle/base,short-prompt/blue_bottle.mp4
+Short prompt,placard,Dark rectangular placard (uncertain),Excluded — unclear,Unbuilt and untested,Visible left side; identity uncertain,,
+Longer prompt,desk,Carbon-pattern tabletop,Included,Authoring and whole-scene gravity,Scene step pass; authored pass,/World/Desk,longer-prompt/desk.mp4
+Longer prompt,riser,Overhead black framed riser,Included,Authoring and whole-scene gravity,Scene step pass; authored pass,/World/UpperRiser,longer-prompt/riser.mp4
+Longer prompt,document,Document on riser (uncertain),Excluded — unclear,Unbuilt and untested,Visible inside framed area; shape and flexible class provisional,,
+Longer prompt,clear_clip,Clear riser clip (uncertain),Excluded — unclear,Unbuilt and untested,Support accessory,,
+Longer prompt,organizer,Wood organizer base and upright,Included,Authoring and whole-scene gravity,Scene step pass; authored dynamic body on expected static support; peak 0.01 mm,/World/WoodDock,longer-prompt/organizer.mp4
+Longer prompt,phone_ledge,Removable wide wooden phone ledge,Included,Franka grasp and visible fit,0/3 grasps credited; peak 1.10 mm,/World/PhoneShelf,longer-prompt/phone_ledge.mp4
+Longer prompt,narrow_stand,Narrow wooden stand panel,Included,Franka grasp and visible fit,0/3 grasps credited; peak 0.01 mm,/World/WoodPanel,longer-prompt/narrow_stand.mp4
+Longer prompt,stand_foot,Narrow stand foot or cleat (uncertain),Excluded — unclear,Unbuilt and untested,Mark as component if geometry visibly integrated,,
+Longer prompt,phone,Smartphone,Included,Franka grasp and visible fit,1/3 grasps credited; peak 1.20 mm,/World/Phone,longer-prompt/phone.mp4
+Longer prompt,headphone_band,Black band with two padded ends,Included,Franka grasp and visible fit; hinge drive and return,0/3 grasps credited; 2/2 hinges pass both; peak 3.89 mm,/World/OverearBand,longer-prompt/headphone_band.mp4
+Longer prompt,silver_flat,Flat silver rectangular accessory,Included,Franka grasp and visible fit,3/3 grasps credited; peak 1.28 mm,/World/AluminumCard,longer-prompt/silver_flat.mp4
+Longer prompt,open_tin,Dark rectangular shallow case,Included,Franka grasp and visible fit,3/3 grasps credited; peak 1.29 mm,/World/AccessoryTray,longer-prompt/open_tin.mp4
+Longer prompt,dark_insert,Dark narrow piece (uncertain),Excluded — unclear,Unbuilt and untested,Mark uncertain if motion cannot distinguish from trim,,
+Longer prompt,chrome_case,Chrome-and-black rounded accessory,Included,Franka grasp and visible fit; hinge drive and return,3/3 grasps credited; 1/1 hinges pass both; peak 1.39 mm,/World/DarkAccessoryCase,longer-prompt/chrome_case.mp4
+Longer prompt,chrome_insert,Silver dual-opening component (uncertain),Excluded — unclear,Unbuilt and untested,Do not duplicate as a free part if same assembly,,
+Longer prompt,power_bank,White magnetic power bank,Included,Franka grasp and visible fit,3/3 grasps credited; peak 1.17 mm,/World/PowerBank,longer-prompt/power_bank.mp4
+Longer prompt,earbud_case_active,White charging case handled with earbuds,Included,Franka grasp and visible fit; hinge drive and return,3/3 grasps credited; 1/1 hinges pass both; peak 1.71 mm,/World/PrimaryEarbudsCase,longer-prompt/earbud_case_active.mp4
+Longer prompt,earbud_case_other,Second white earbud case,Included,Franka grasp and visible fit; hinge drive and return,3/3 grasps credited; 1/1 hinges pass both; peak 1.25 mm,/World/SpareEarbudsCase,longer-prompt/earbud_case_other.mp4
+Longer prompt,earbud_left,Earbud 1,Included,Franka grasp and visible fit,3/3 grasps credited; peak 24.94 mm,/World/LeftEarbud,longer-prompt/earbud_left.mp4
+Longer prompt,earbud_right,Earbud 2,Included,Franka grasp and visible fit,3/3 grasps credited; peak 4.31 mm,/World/RightEarbud,longer-prompt/earbud_right.mp4
+Longer prompt,tracker,White teardrop tag,Included,Franka grasp and visible fit,0/3 grasps credited; peak 0.85 mm,/World/FinderTag,longer-prompt/tracker.mp4
+Longer prompt,glasses,Black folding sunglasses,Included,Franka grasp and visible fit; hinge drive and return,2/3 grasps credited; 2/2 hinges pass both; peak 0.40 mm,/World/Sunglasses,longer-prompt/glasses.mp4
+Longer prompt,glasses_wrap,Black flap pouch,Included,Newton VBD clamped load and release,2/2 VBD settings responded,/World/LeatherWrap,longer-prompt/glasses_wrap.mp4
+Longer prompt,cloth,Light cleaning cloth (uncertain),Excluded — unclear,Unbuilt and untested,Partial visibility,,
+Longer prompt,gray_sleeve,Gray rolled sleeve or pouch (uncertain),Excluded — unclear,Unbuilt and untested,Separate visible pouch or sleeve,,
+Longer prompt,orb,Gold wire ornament,Included,Franka grasp and visible fit,0/3 grasps credited; peak 0.06 mm,/World/GoldOrb,longer-prompt/orb.mp4
+Longer prompt,bust,White ornament on round foot,Included,Franka grasp and visible fit,0/3 grasps credited; peak 0.05 mm,/World/WhitePedestal,longer-prompt/bust.mp4
+Longer prompt,blue_bottle,Translucent blue desktop container,Included,Franka grasp and visible fit,3/3 grasps credited; peak 3.23 mm,/World/BlueBottle,longer-prompt/blue_bottle.mp4
+Longer prompt,placard,Dark rectangular placard (uncertain),Excluded — unclear,Unbuilt and untested,Visible left side; identity uncertain,,
+Complete pipeline,desk,Carbon-pattern tabletop,Included,Authoring and whole-scene gravity,Scene step pass; authored pass,/World/Modeled/Worktop,complete-pipeline/desk.mp4
+Complete pipeline,riser,Overhead black framed riser,Included,Authoring and whole-scene gravity,Scene step pass; authored pass,/World/Modeled/BackShelf,complete-pipeline/riser.mp4
+Complete pipeline,document,Document on riser (uncertain),Excluded — unclear,Unbuilt and untested,Visible inside framed area; shape and flexible class provisional,,
+Complete pipeline,clear_clip,Clear riser clip (uncertain),Excluded — unclear,Unbuilt and untested,Support accessory,,
+Complete pipeline,organizer,Wood organizer base and upright,Included,Authoring and whole-scene gravity,Scene step pass; authored pass,/World/Modeled/Organizer,complete-pipeline/organizer.mp4
+Complete pipeline,phone_ledge,Removable wide wooden phone ledge,Included,Franka grasp and visible fit,0/3 grasps credited; peak 3.88 mm,/World/Modeled/PhoneShelf,complete-pipeline/phone_ledge.mp4
+Complete pipeline,narrow_stand,Narrow wooden stand panel,Included,Franka grasp and visible fit,0/3 grasps credited; peak 5.08 mm,/World/Modeled/SmallWoodStand,complete-pipeline/narrow_stand.mp4
+Complete pipeline,stand_foot,Narrow stand foot or cleat (uncertain),Excluded — unclear,Unbuilt and untested,Mark as component if geometry visibly integrated,,
+Complete pipeline,phone,Smartphone,Included,Franka grasp and visible fit,3/3 grasps credited; peak 21.54 mm,/World/Modeled/Handset,complete-pipeline/phone.mp4
+Complete pipeline,headphone_band,Black band with two padded ends,Included,Franka grasp and visible fit; hinge drive and return,0/3 grasps credited; 2/2 hinges pass both; peak 30.92 mm,/World/Modeled/Headphones,complete-pipeline/headphone_band.mp4
+Complete pipeline,silver_flat,Flat silver rectangular accessory,Included,Franka grasp and visible fit,3/3 grasps credited; peak 35.02 mm,/World/Modeled/SilverUnit,complete-pipeline/silver_flat.mp4
+Complete pipeline,open_tin,Dark rectangular shallow case,Included,Franka grasp and visible fit,3/3 grasps credited; peak 0.18 mm,/World/Modeled/PartsTin,complete-pipeline/open_tin.mp4
+Complete pipeline,dark_insert,Dark narrow piece (uncertain),Excluded — unclear,Unbuilt and untested,Mark uncertain if motion cannot distinguish from trim,,
+Complete pipeline,chrome_case,Chrome-and-black rounded accessory,Included,Franka grasp and visible fit; hinge drive and return,3/3 grasps credited; 1/1 hinges pass both; peak 7.74 mm,/World/Modeled/ChromeCase,complete-pipeline/chrome_case.mp4
+Complete pipeline,chrome_insert,Silver dual-opening component (uncertain),Excluded — unclear,Unbuilt and untested,Do not duplicate as a free part if same assembly,,
+Complete pipeline,power_bank,White magnetic power bank,Included,Franka grasp and visible fit,3/3 grasps credited; peak 21.36 mm,/World/Modeled/PowerBank,complete-pipeline/power_bank.mp4
+Complete pipeline,earbud_case_active,White charging case handled with earbuds,Included,Franka grasp and visible fit; hinge drive and return,3/3 grasps credited; 1/1 hinges pass both; peak 16.36 mm,/World/Modeled/ChargingCase,complete-pipeline/earbud_case_active.mp4
+Complete pipeline,earbud_case_other,Second white earbud case,Included,Franka grasp and visible fit; hinge drive and return,3/3 grasps credited; 1/1 hinges pass both; peak 7.16 mm,/World/Modeled/SpareCase,complete-pipeline/earbud_case_other.mp4
+Complete pipeline,earbud_left,Earbud 1,Included,Franka grasp and visible fit,3/3 grasps credited; peak 2.52 mm,/World/Modeled/EarbudL,complete-pipeline/earbud_left.mp4
+Complete pipeline,earbud_right,Earbud 2,Included,Franka grasp and visible fit,3/3 grasps credited; peak 2.52 mm,/World/Modeled/EarbudR,complete-pipeline/earbud_right.mp4
+Complete pipeline,tracker,White teardrop tag,Included,Franka grasp and visible fit,3/3 grasps credited; peak 0.08 mm,/World/Modeled/KeyFob,complete-pipeline/tracker.mp4
+Complete pipeline,glasses,Black folding sunglasses,Included,Franka grasp and visible fit; hinge drive and return,3/3 grasps credited; 2/2 hinges pass both; peak 43.61 mm,/World/Modeled/Sunglasses,complete-pipeline/glasses.mp4
+Complete pipeline,glasses_wrap,Black flap pouch,Included,Newton VBD clamped load and release,2/2 VBD settings responded,/World/Modeled/GlassesSleeve,complete-pipeline/glasses_wrap.mp4
+Complete pipeline,cloth,Light cleaning cloth (uncertain),Excluded — unclear,Unbuilt and untested,Partial visibility,,
+Complete pipeline,gray_sleeve,Gray rolled sleeve or pouch (uncertain),Excluded — unclear,Unbuilt and untested,Separate visible pouch or sleeve,,
+Complete pipeline,orb,Gold wire ornament,Included,Franka grasp and visible fit,0/3 grasps credited; peak 0.69 mm,/World/Modeled/GoldWire,complete-pipeline/orb.mp4
+Complete pipeline,bust,White ornament on round foot,Included,Franka grasp and visible fit,0/3 grasps credited; peak 3.62 mm,/World/Modeled/WhiteStand,complete-pipeline/bust.mp4
+Complete pipeline,blue_bottle,Translucent blue desktop container,Included,Franka grasp and visible fit,3/3 grasps credited; peak 3.72 mm,/World/Modeled/BlueBottle,complete-pipeline/blue_bottle.mp4
+Complete pipeline,placard,Dark rectangular placard (uncertain),Excluded — unclear,Unbuilt and untested,Visible left side; identity uncertain,,

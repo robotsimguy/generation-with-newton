@@ -1,0 +1,12 @@
+variant,asset_ids,change,evidence
+static-only,headphone_band,Raised to clear tabletop,Static collision extents reached 1.5 mm below table
+static-only,earbud_left;earbud_right,Spread and raised loose earbuds,AABB pairs overlapped charging pack and dark case
+static-only,glasses,Lowered folded frame toward tabletop,Static collision extents left 10.8 mm unsupported
+static-only,desk;riser;organizer;phone_ledge;narrow_stand;phone;chrome_case;glasses;glasses_wrap,Revised material color or reflectivity,Visual comparison with keyframes
+newton-feedback,desk,Replaced flat convex hull with three box sections,Thin props sank through support in Newton gravity
+newton-feedback,all rigid and static assets,Added separate Newton reporting-gap and hard-contact layer,Box-only diagnostic still tunneled under gravity
+newton-feedback,glasses_wrap,Reparented simulation surface and moved thickness to supported geometry field,Newton importer ownership and parameter warnings
+newton-feedback,earbud_case_active,Closed initial lid while retaining hinge range,Centered lift had an 8.8 mm visual overlap with a finger pad and early footage supports closed position
+newton-feedback,earbud_case_active;earbud_case_other;glasses,Lowered estimated passive hinge damping,Measured travel lag and return error
+newton-feedback,glasses,Fit collision envelope to visual rim and lens,Centered grasp showed more than 2 mm of visual pad overlap
+newton-feedback,headphone_band;earbud_left;earbud_right;glasses,Adjusted starting poses,Gravity displacement and visible support

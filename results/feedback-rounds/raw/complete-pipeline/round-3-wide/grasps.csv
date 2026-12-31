@@ -1,0 +1,86 @@
+id,offset_mm,status,peak_mm,hold_min_mm,bilateral_samples,unsupported_lift_samples,landed_samples,penetration_mm,control
+phone_ledge,-5,no sustained pinch,0.15,0.0,0,0,25,0.385,
+phone_ledge,5,no sustained pinch,0.07,0.0,0,0,25,0.385,
+phone_ledge,-10,pass,72.04,71.85,60,60,25,1.33,
+phone_ledge,10,no sustained pinch,0.1,0.0,0,0,25,0.385,
+phone_ledge,0,no sustained pinch,0.0,0.0,0,0,25,0.276,True
+narrow_stand,-5,no sustained pinch,0.0,0.0,0,0,25,0.372,
+narrow_stand,5,no sustained pinch,0.0,-0.0,0,0,25,0.37,
+narrow_stand,-10,no sustained pinch,14.61,-0.0,0,0,25,0.338,
+narrow_stand,10,no sustained pinch,0.02,0.0,0,0,25,0.37,
+narrow_stand,0,no sustained pinch,0.01,-0.0,0,0,25,0.372,True
+phone,-5,pass,84.34,84.28,60,60,25,0.282,
+phone,5,release failed,87.3,87.29,60,60,15,0.525,
+phone,-10,no sustained pinch,0.0,0.0,0,0,25,0.213,
+phone,10,no sustained pinch,0.0,0.0,0,0,25,0.213,
+phone,0,no sustained pinch,0.0,-0.0,0,0,25,0.0,True
+headphone_band,-5,no sustained pinch,-0.0,-5.17,0,0,25,0.0,
+headphone_band,5,no sustained pinch,-0.0,-5.17,0,0,25,0.0,
+headphone_band,-10,no sustained pinch,-0.0,-5.17,0,0,25,0.0,
+headphone_band,10,no sustained pinch,-0.0,-5.17,0,0,25,0.0,
+headphone_band,0,no sustained pinch,-0.0,-5.17,0,0,25,0.0,True
+silver_flat,-5,pass,85.01,84.95,60,60,25,0.214,
+silver_flat,5,pass,84.92,84.61,60,60,25,0.249,
+silver_flat,-10,pass,84.51,84.47,60,60,25,0.323,
+silver_flat,10,pass,84.05,83.89,60,60,25,0.348,
+silver_flat,0,no sustained pinch,0.0,-0.0,0,0,25,0.0,True
+open_tin,-5,pass,84.94,84.93,60,60,25,0.4,
+open_tin,5,pass,85.04,85.02,60,60,25,0.312,
+open_tin,-10,pass,85.08,85.07,60,60,25,0.301,
+open_tin,10,pass,84.93,84.92,60,60,25,0.318,
+open_tin,0,no sustained pinch,0.0,-0.0,0,0,25,0.0,True
+chrome_case,-5,pass,85.25,85.22,60,60,25,0.306,
+chrome_case,5,pass,85.05,85.03,60,60,25,0.212,
+chrome_case,-10,pass,85.4,85.38,60,60,25,0.235,
+chrome_case,10,pass,85.1,85.08,60,60,25,0.281,
+chrome_case,0,no sustained pinch,0.0,0.0,0,0,25,0.0,True
+power_bank,-5,pass,84.24,84.19,60,60,25,0.28,
+power_bank,5,pass,84.18,84.14,60,60,25,0.261,
+power_bank,-10,pass,90.42,90.41,60,60,24,0.436,
+power_bank,10,pass,98.71,98.7,60,60,25,0.317,
+power_bank,0,no sustained pinch,0.0,0.0,0,0,25,0.0,True
+earbud_case_active,-5,pass,82.5,82.41,60,60,25,0.453,
+earbud_case_active,5,pass,82.87,82.81,60,60,25,0.406,
+earbud_case_active,-10,pass,81.71,81.63,60,60,25,0.196,
+earbud_case_active,10,pass,73.82,73.75,60,60,25,0.484,
+earbud_case_active,0,no sustained pinch,-0.0,-0.01,0,0,25,0.0,True
+earbud_case_other,-5,pass,85.19,85.17,60,60,25,0.416,
+earbud_case_other,5,pass,85.13,85.11,60,60,25,0.451,
+earbud_case_other,-10,pass,85.14,85.12,60,60,25,0.394,
+earbud_case_other,10,pass,85.08,85.07,60,60,25,0.512,
+earbud_case_other,0,no sustained pinch,0.0,0.0,0,0,25,0.0,True
+earbud_left,-5,pass,84.99,84.56,60,60,25,0.929,
+earbud_left,5,pass,85.11,85.0,60,60,25,0.37,
+earbud_left,-10,pass,84.95,84.63,60,60,25,0.593,
+earbud_left,10,pass,85.91,85.85,60,60,25,0.393,
+earbud_left,0,no sustained pinch,0.0,0.0,0,0,25,0.0,True
+earbud_right,-5,pass,86.12,85.91,60,60,25,0.396,
+earbud_right,5,pass,85.28,85.21,60,60,25,0.356,
+earbud_right,-10,pass,86.48,86.45,60,60,25,0.435,
+earbud_right,10,pass,85.89,85.76,60,60,25,0.394,
+earbud_right,0,no sustained pinch,0.0,-0.0,0,0,25,0.0,True
+tracker,-5,pass,83.26,83.21,60,60,25,0.476,
+tracker,5,pass,83.2,83.17,60,60,25,0.476,
+tracker,-10,pass,82.56,82.32,60,60,25,0.417,
+tracker,10,pass,83.47,82.7,60,60,25,0.529,
+tracker,0,no sustained pinch,0.0,-0.0,0,0,25,0.0,True
+glasses,-5,pass,85.0,84.97,60,60,25,0.325,
+glasses,5,pass,86.53,86.49,60,60,25,0.424,
+glasses,-10,pass,85.03,84.99,60,60,25,0.335,
+glasses,10,pass,86.45,86.36,60,60,25,0.456,
+glasses,0,no sustained pinch,-0.0,-0.77,0,0,25,0.0,True
+orb,-5,no sustained pinch,0.93,0.06,0,0,25,0.171,
+orb,5,no sustained pinch,0.93,0.04,0,0,25,0.171,
+orb,-10,no sustained pinch,1.77,0.21,0,0,25,0.194,
+orb,10,no sustained pinch,2.34,0.17,0,0,25,0.194,
+orb,0,no sustained pinch,0.0,-0.0,0,0,25,0.0,True
+bust,-5,no sustained pinch,-0.0,-1.25,0,0,25,0.0,
+bust,5,no sustained pinch,-0.0,-1.11,0,0,25,0.037,
+bust,-10,no sustained pinch,-0.0,-1.25,0,0,25,0.0,
+bust,10,no sustained pinch,-0.0,-1.11,0,0,25,0.063,
+bust,0,no sustained pinch,-0.0,-1.11,0,0,25,0.04,True
+blue_bottle,-5,pass,84.98,84.94,60,60,25,0.453,
+blue_bottle,5,pass,84.92,84.87,60,60,25,0.584,
+blue_bottle,-10,pass,85.04,84.99,60,60,25,0.378,
+blue_bottle,10,pass,84.94,84.92,60,60,25,0.52,
+blue_bottle,0,no sustained pinch,0.0,-0.0,0,0,25,0.0,True

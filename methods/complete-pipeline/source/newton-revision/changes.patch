@@ -1,0 +1,278 @@
+--- a/model.py
++++ b/model.py
+@@ -192,13 +192,24 @@
+     bpy.ops.object.convert(target='MESH')
+     return bpy.context.object
+ 
+-def loop(n,c,rx,ry,r,m,parent=None,plane='XY'):
++def loop(n,c,rx,ry,r,m,parent=None,plane='XY',with_colliders=False):
+     pts=[]
+     for i in range(64):
+         a=2*pi*i/64
+         u,v=rx*cos(a),ry*sin(a)
+         pts.append((c[0]+u,c[1]+v,c[2]) if plane=='XY' else (c[0]+u,c[1],c[2]+v))
+-    return path(n,pts,r,m,parent,True)
++    result=path(n,pts,r,m,parent,True)
++    if with_colliders:
++        # Sample actual rim tubes as separate convex segments so both
++        # apertures stay unobstructed. All eight edges use the visible tube radius.
++        for i in range(0,len(pts),8):
++            interval=[pts[j%len(pts)] for j in range(i,i+9,2)]
++            # Smaller arcs avoid replacing the oval by an octagonal barrier.
++            for a,b in zip(interval[::2],interval[2::2]):
++                shape=rod(n+' contact',a,b,r,m,parent,'convexHull',16)
++                shape['CollisionOnly']=True
++                shape.hide_render=True
++    return result
+ 
+ def shell(n,p,rxy,dz,width,m,parent=None):
+     # Curved planar lip with a central opening. A 48-sector annulus leaves the aperture clear.
+@@ -234,6 +245,7 @@
+     i=inventory[k]
+     o=empty(k,i['location_m'])
+     o.rotation_euler.z=radians(i['yaw_deg'])
++    o.rotation_euler.y=radians(i.get('pitch_deg',0))
+     kind=i['required_behavior']['kind']
+     o['id']=k
+     o['description']=i['note']
+@@ -321,14 +333,16 @@
+ oval=[(.066*cos(a*pi/24),.053*sin(a*pi/24),.049+.004*cos(a*pi/24)) for a in range(24)]
+ path('Curved graphite headband',oval,.0075,'Graphite polymer',base)
+ path('Headband inner padding',[(x*.96,y*.90,z-.004) for x,y,z in oval[3:-3]],.006,'Headphone fabric',base)
+-for i,(a,b) in enumerate(zip(oval[::2],oval[2::2])):
+-    rod(f'Band segment collider {i}',a,b,.005,'Graphite polymer',base,'convexHull')
++for i,(a,b) in enumerate(zip(oval[:-1],oval[1:])):
++    shape=rod(f'Band segment collider {i}',a,b,.0075,'Graphite polymer',base,'convexHull')
++    shape['CollisionOnly']=True
++    shape.hide_render=True
+ for s in [-1,1]:
+     piece=body('LeftCup' if s<0 else 'RightCup',(s*.065,0,.033),.0615)
+     colbox('Oval shell',(0,-.004,.004),(.043,.063,.032),'Graphite polymer',piece,.012)
+     box('Metal cup seam',(0,-.004,.0175),(.039,.057,.003),'Cool satin aluminium',piece,.001)
+-    ell('Soft ear cushion',(0,.001,-.009),(.025,.034,.011),'Headphone fabric',piece)
+-    box('Headphone hinge trim',(0,.028,.022),(.012,.018,.009),'Dark anodized frame',piece)
++    ell('Soft ear cushion',(0,.001,-.009),(.025,.034,.011),'Headphone fabric',piece,collider='convexHull')
++    colbox('Headphone hinge trim',(0,.028,.022),(.012,.018,.009),'Dark anodized frame',piece)
+     hinge('LeftSwivel' if s<0 else 'RightSwivel',base,piece,'Z',-45,70)
+ 
+ def case(k,w,d,h,mass,finish_name='White polymer',angle=90):
+@@ -393,14 +407,14 @@
+ frame=body('Frame',(0,0,.010),.024)
+ for x in [-.032,.032]:
+     ell('Dark curved lens',(x,0,.010),(.027,.021,.0031),'Smoke tinted acrylic',frame,collider='convexHull')
+-    loop('Gloss acetate rim',(x,0,.010),.029,.0222,.0019,'Black acetate',frame)
+-    box('Frame hinge block',(x*1.89,.002,.005),(.009,.008,.010),'Black acetate',frame)
++    loop('Gloss acetate rim',(x,0,.010),.029,.0222,.0019,'Black acetate',frame,with_colliders=True)
++    colbox('Frame hinge block',(x*1.89,.002,.005),(.009,.008,.010),'Black acetate',frame)
+ path('Nose bridge',[(-.013,-.003,.011),(-.007,0,.015),(0,.002,.015),(.007,0,.015),(.013,-.003,.011)],.0023,'Black acetate',frame)
+ for sign in [-1,1]:
+     temp=body('LeftTemple' if sign<0 else 'RightTemple',(sign*.062,sign*.004,.008),.0045)
+     pts=[(0,0,0),(-sign*.031,-.001,0),(-sign*.083,sign*.008,-.0015),(-sign*.111,sign*.011,-.004)]
+     path('Tapered spectacle temple',pts,.0026,'Black acetate',temp)
+-    for a,b in zip(pts[:-1],pts[1:]):rod('Temple rigid core',a,b,.0019,'Black acetate',temp,'convexHull')
++    for a,b in zip(pts[:-1],pts[1:]):rod('Temple rigid core',a,b,.0026,'Black acetate',temp,'convexHull')
+     hinge('LeftOpening' if sign<0 else 'RightOpening',frame,temp,'Z',-93 if sign<0 else -3,3 if sign<0 else 93)
+ 
+ key('GlassesSleeve')
+@@ -444,12 +458,12 @@
+ rod('Gold plinth',(0,0,0),(0,0,.007),.031,'Brushed gold',collider='convexHull')
+ rod('Crown stem',(0,0,.006),(0,0,.073),.0025,'Brushed gold',collider='convexHull')
+ crown=[(.045*cos(i*pi/4),.045*sin(i*pi/4),.091+.006*(i%2)) for i in range(8)]
+-loop('Wire equator',(0,0,.092),.044,.044,.0011,'Brushed gold')
++loop('Wire equator',(0,0,.092),.044,.044,.0011,'Brushed gold',with_colliders=True)
+ for i,a in enumerate(crown):
+     c=crown[(i+3)%len(crown)]
+     rod('Crown spoke',a,(0,0,.057),.00095,'Brushed gold',collider='convexHull',vert=12)
+-    rod('Upper star lacing',a,c,.0007,'Brushed gold',vert=12)
+-    rod('Top cage strut',a,(0,0,.123),.00088,'Brushed gold',vert=12)
++    rod('Upper star lacing',a,c,.0007,'Brushed gold',collider='convexHull',vert=12)
++    rod('Top cage strut',a,(0,0,.123),.00088,'Brushed gold',collider='convexHull',vert=12)
+ 
+ scene.render.image_settings.file_format='PNG'
+ def aim(o,point):o.rotation_euler=(Vector(point)-o.location).to_track_quat('-Z','Y').to_euler()
+@@ -485,6 +499,9 @@
+             area.spaces.active.shading.color_type='MATERIAL'
+ bpy.ops.wm.save_as_mainfile(filepath=str(generated/'Desk.blend'))
+ (generated/'Authored-layout.json').write_text(json.dumps(author,indent=2)+'\n')
++for o in bpy.data.objects:
++    if o.get('CollisionOnly'):
++        o.hide_render=False
+ bpy.ops.wm.usd_export(filepath=str(generated/'Modeled-Desk.usdc'),root_prim_path='/World',
+     selected_objects_only=False,export_animation=False,export_meshes=True,export_materials=True,
+     export_textures_mode="KEEP",relative_paths=True,generate_preview_surface=True,export_cameras=True,export_lights=False,export_custom_properties=True)
+--- a/assemble_cold_desk.py
++++ b/assemble_cold_desk.py
+@@ -108,6 +108,9 @@
+             P.MeshCollisionAPI.Apply(shape).CreateApproximationAttr(a.Get())
+             M.MaterialBindingAPI.Apply(shape).Bind(phys,materialPurpose='physics')
+             collision.append(shape)
++            if p.GetAttribute('userProperties:CollisionOnly').Get():
++                G.Imageable(shape).CreatePurposeAttr('guide')
++                G.Imageable(shape).CreateVisibilityAttr('invisible')
+     if spec['behavior']=='rigid':
+         rigid(asset,spec['mass'],collision)
+     elif spec['behavior']=='articulated':
+@@ -171,7 +174,7 @@
+     placed.GetPrim().GetReferences().AddReference('./'+dest.relative_to(root).as_posix())
+     placed.GetPrim().SetDisplayName(item['title'])
+     placed.AddTranslateOp().Set(Gf.Vec3d(*item['location_m']))
+-    placed.AddRotateZOp().Set(item['yaw_deg'])
++    placed.AddRotateXYZOp().Set(Gf.Vec3f(0,item.get('pitch_deg',0),item['yaw_deg']))
+     found=inspect_behavior(placed.GetPrim(),item['required_behavior'])
+     check_joints(asset,placed.GetPrim())
+     reports[key]={'prim':str(placed.GetPath()),'requirement':item['required_behavior'],**found}
+--- a/Review.json
++++ b/Review.json
+@@ -50,7 +50,7 @@
+     "location_m": [
+       0.087,
+       0.095,
+-      0.07
++      0.079
+     ],
+     "yaw_deg": 0,
+     "mass_kg": 0.072,
+@@ -63,9 +63,9 @@
+     "title": "Small upright wood stand",
+     "frame": 1063,
+     "location_m": [
+-      -0.205,
++      -0.24,
+       0.084,
+-      0
++      0.0004
+     ],
+     "yaw_deg": -4,
+     "mass_kg": 0.084,
+@@ -80,7 +80,7 @@
+     "location_m": [
+       0.087,
+       0.095,
+-      0.079
++      0.0875
+     ],
+     "yaw_deg": 0,
+     "mass_kg": 0.195,
+@@ -93,9 +93,9 @@
+     "title": "Dark folding headphones",
+     "frame": 0,
+     "location_m": [
+-      0.232,
+-      0.031,
+-      0
++      0.28,
++      0.068,
++      -0.022
+     ],
+     "yaw_deg": -15,
+     "mass_kg": 0.228,
+@@ -110,9 +110,9 @@
+     "title": "White charging case",
+     "frame": 430,
+     "location_m": [
+-      -0.116,
+-      -0.112,
+-      0
++      -0.13,
++      -0.151,
++      0.001
+     ],
+     "yaw_deg": 8,
+     "mass_kg": 0.045,
+@@ -127,9 +127,9 @@
+     "title": "Second small white case",
+     "frame": 315,
+     "location_m": [
+-      -0.18,
+-      -0.092,
+-      0
++      -0.205,
++      -0.146,
++      0.001
+     ],
+     "yaw_deg": 16,
+     "mass_kg": 0.041,
+@@ -144,9 +144,9 @@
+     "title": "Left white earbud",
+     "frame": 0,
+     "location_m": [
+-      -0.027,
+-      -0.103,
+-      0
++      -0.05,
++      -0.148,
++      0.0008
+     ],
+     "yaw_deg": -15,
+     "mass_kg": 0.0053,
+@@ -159,9 +159,9 @@
+     "title": "Right white earbud",
+     "frame": 0,
+     "location_m": [
+-      -0.008,
+-      -0.116,
+-      0
++      -0.02,
++      -0.155,
++      0.0008
+     ],
+     "yaw_deg": 55,
+     "mass_kg": 0.0053,
+@@ -174,9 +174,9 @@
+     "title": "White magnetic power bank",
+     "frame": 182,
+     "location_m": [
+-      0.054,
+-      -0.147,
+-      0
++      0.057,
++      -0.17,
++      0.0008
+     ],
+     "yaw_deg": -6,
+     "mass_kg": 0.113,
+@@ -204,9 +204,9 @@
+     "title": "Black sunglasses",
+     "frame": 182,
+     "location_m": [
+-      -0.295,
+-      0.047,
+-      0.01
++      -0.297,
++      0.064,
++      0.008
+     ],
+     "yaw_deg": 73,
+     "mass_kg": 0.033,
+@@ -221,8 +221,8 @@
+     "title": "Black flexible glasses sleeve",
+     "frame": 700,
+     "location_m": [
+-      -0.307,
+-      0.047,
++      -0.31,
++      -0.096,
+       0
+     ],
+     "yaw_deg": 76,
+@@ -299,16 +299,17 @@
+     "title": "Translucent blue bottle",
+     "frame": 182,
+     "location_m": [
+-      -0.433,
++      -0.392,
+       -0.1,
+-      0
++      0.0125
+     ],
+     "yaw_deg": -13,
+     "mass_kg": 0.049,
+     "required_behavior": {
+       "kind": "rigid"
+     },
+-    "note": "Slim blue capped container beside white bust. Contents unverified."
++    "note": "Slim blue capped container beside white bust. Contents unverified.",
++    "pitch_deg": -90
+   },
+   "GoldWire": {
+     "title": "Gold wire ornament",

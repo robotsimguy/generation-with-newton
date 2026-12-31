@@ -1,0 +1,4 @@
+version,branch_parent,start_utc,freeze_utc,wall_seconds,additional_edit_rounds,distinct_assets_changed,notes
+baseline,,2026-12-31T02:12:39Z,2026-12-31T02:17:25.650097+00:00,286.7,,21,First inventory-authoring marker through freeze. Earlier clip review excluded. Blender build segment 1.712 s. One export-option correction and one collider-descendant assembly correction.
+static-revision,baseline,2026-12-31T02:17:31+00:00,2026-12-31T02:18:12.260691+00:00,41.3,1,6,Video and static render and bounds review. No Newton results used.
+newton-revision,baseline,2026-12-31T02:18:43+00:00,2026-12-31T02:20:08.900676+00:00,85.9,1,13,Baseline Newton diagnostics and one focused candidate retest. One collision visibility export correction.

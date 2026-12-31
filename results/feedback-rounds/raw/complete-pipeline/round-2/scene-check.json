@@ -1,0 +1,19 @@
+{
+  "import": "pass",
+  "rigid_body_count": 24,
+  "particle_count": 273,
+  "import_warnings": [
+    "/World/Modeled/GlassesSleeve/Sleeve_curved_front/Sleeve_curved_front: surfaceShearStiffness is not applied -- Newton's isotropic cloth membrane makes stretch and shear share one modulus. An anisotropic membrane (e.g. SolverStyle3D's tri_aniso_ke) can honor it; the value is preserved in path_cloth_attrs."
+  ],
+  "gravity_integrator": "discrete",
+  "rigid_gravity": "pass",
+  "rigid_solver_warnings": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

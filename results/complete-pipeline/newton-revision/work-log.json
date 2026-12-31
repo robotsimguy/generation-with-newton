@@ -1,0 +1,8 @@
+{
+  "wall_s": 85.9,
+  "edit_rounds": 1,
+  "asset_count": 13,
+  "recorded_utc": "2026-12-31T02:35:10.494219+00:00",
+  "stage": "complete-pipeline/newton-revision/scene.usd",
+  "mapping": "complete-pipeline/newton-revision/mapping.csv"
+}

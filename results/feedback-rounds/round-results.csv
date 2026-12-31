@@ -1,0 +1,16 @@
+workflow,stage,asset_checks_pass,asset_checks_total,grasp_pass,grasp_total,hinges_pass_both,hinges_total,standard_scene_step,peak_body_displacement_mm,wide_grasps_pass,wide_grasps_total
+Short prompt,Initial,6,18,32,51,0,7,pass,4225.718,,
+Short prompt,Static-only,6,18,32,51,0,7,pass,4225.718,,
+Short prompt,Round 1,10,18,36,51,6,7,blocked,,43,68
+Short prompt,Round 2,9,18,35,51,6,7,blocked,,,
+Short prompt,Round 3,10,18,36,51,7,7,blocked,,47,68
+Longer prompt,Initial,8,18,31,51,4,7,pass,4224.608,,
+Longer prompt,Static-only,8,18,31,51,4,7,pass,4224.608,,
+Longer prompt,Round 1,10,18,32,51,7,7,pass,235.777,45,68
+Longer prompt,Round 2,10,18,30,51,7,7,pass,72.019,,
+Longer prompt,Round 3,10,18,30,51,7,7,pass,24.943,42,68
+Complete pipeline,Initial,11,18,32,51,7,7,pass,56.678,,
+Complete pipeline,Static-only,11,18,32,51,7,7,pass,35.024,,
+Complete pipeline,Round 1,12,18,34,51,7,7,pass,35.558,44,68
+Complete pipeline,Round 2,13,18,37,51,7,7,pass,35.558,,
+Complete pipeline,Round 3,13,18,36,51,7,7,pass,43.609,46,68

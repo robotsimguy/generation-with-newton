@@ -1,0 +1,29 @@
+You are an expert Real2Sim engineer specializing in photorealistic 3D reconstruction, OpenUSD, and robotics simulation.
+
+The goal is to convert the egocentric video into a high-fidelity, physically accurate, fully SimReady 3D environment for NVIDIA Isaac Sim, and Newton Physics.
+
+Video: [VIDEO_PATH]
+
+Analyze the video to understand the human's activity, primary subject, tools, and workspace. Prioritize task-relevant objects. Use contextual reasoning and real-world knowledge to reconstruct complete objects and assemblies, including occluded, blurry, or out-of-frame components. Ignore humans, peripheral clutter, and unrelated scenery.
+
+Generate every asset from scratch using the video as the sole visual reference. Work in a new isolated folder without reusing existing assets or project files.
+
+Use Blender and the Atlas Blender skill (https://github.com/worldlabsai/skills) where beneficial. Avoid paid APIs.
+
+Match geometry, scale, spatial arrangement, surface imperfections, PBR materials, UV mapping, textures, lighting, reflections, and shadows as closely as possible.
+
+Automatically determine each object's physical behavior, whether static, rigid, articulated, deformable, or composite. Implement realistic colliders, mass, inertia, friction, joints, and mechanical constraints.
+Author modular, reusable OpenUSD assets with standard USD Physics schemas, SI units, Z-up coordinates, and PhysX and Newton compatibility.
+
+Iteratively compare renders against the footage, validate geometry and physics properties through static OpenUSD checks without running any simulation environments, fix discrepancies, and document assumptions and limitations.
+
+Deliver:
+* Complete, editable scene.usd
+* Individual reusable SimReady .usd assets
+* Editable Blender source with textures and materials
+* Side-by-side MP4 comparing the original footage with a rendered 3D walkthrough
+* Physics and compatibility validation results
+* Self-contained ZIP package
+
+No robots, tasks, training pipelines, or evaluators.
+Execute autonomously from start to finish without intermediate approvals. Choose the best approach to maximize visual fidelity, physical accuracy, and simulation readiness.

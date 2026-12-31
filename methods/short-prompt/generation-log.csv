@@ -1,0 +1,5 @@
+candidate,elapsed_worker_wall_seconds,scored_revision_rounds,change,interpretation
+superseded-scope-draft,288.0,0,"29 initially mapped objects; geometry, modular USD export and static validation","Initial snapshot, superseded for final scope"
+baseline,332.0,0,21 accepted objects; exclude eight tentative standalone representations,Official baseline. Elapsed time includes the first inventory and scope filter
+static-revision,29.0,1,organizer backboard profile and grain; desk material; neutral lighting and camera,One static feedback round. Elapsed includes preview render and USD export
+newton-revision,29.0,1,seven asset IDs changed from baseline after Newton diagnostic review,One scored physics round with controller held fixed; no mesh/material changes

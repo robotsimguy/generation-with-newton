@@ -1,0 +1,8 @@
+id,pipeline,scene,usd_joint,kind,root_added,status,unit,control_max,control_contacts,negative_request,negative_response,negative_residual,negative_excess,negative_effort,negative_contacts,positive_request,positive_response,positive_residual,positive_excess,positive_effort,positive_contacts
+trial-desk-01-Left,trial,desk,/World/headphone_band/Joints/Left,Revolute,False,moved and returned,deg,0.0,1,-35.0,-34.99999,0.0,0.0,0.00325058,1,35.0,34.99999,0.0,0.0,0.00325058,1
+trial-desk-01-Right,trial,desk,/World/headphone_band/Joints/Right,Revolute,False,moved and returned,deg,0.0,1,-35.0,-34.99999,0.0,0.0,0.00325058,1,35.0,34.99999,0.0,0.0,0.00325058,1
+trial-desk-02-cap,trial,desk,/World/chrome_case/Joints/cap,Revolute,False,moved and returned,deg,0.0,0,-60.0,-59.99997,0.0,0.0,0.0010517,0,,,,,,
+trial-desk-03-lid,trial,desk,/World/earbud_case_active/Joints/lid,Revolute,False,moved and returned,deg,0.0,0,-8.4,-8.4,0.0,0.0,2.828e-05,0,60.0,59.99997,0.0,0.0,0.00020201,0
+trial-desk-04-lid,trial,desk,/World/earbud_case_other/Joints/lid,Revolute,False,moved and returned,deg,0.0,0,-60.0,-59.99997,0.0,0.0,0.00020201,0,,,,,,
+trial-desk-05-arm1,trial,desk,/World/glasses/Joints/arm1,Revolute,False,moved and returned,deg,0.0,1,,,,,,,60.0,59.99997,0.0,0.0,0.00311796,1
+trial-desk-05-arm2,trial,desk,/World/glasses/Joints/arm2,Revolute,False,moved and returned,deg,0.0,1,-60.0,-59.99997,0.0,0.0,0.00311796,1,,,,,,

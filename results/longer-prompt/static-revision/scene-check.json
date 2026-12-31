@@ -1,0 +1,28 @@
+{
+  "import": "pass",
+  "rigid_body_count": 25,
+  "particle_count": 323,
+  "import_warnings": [
+    "/World/LeatherWrap/Collision/SimulationSurface: PhysicsDeformableBodyAPI on ancestor /World/LeatherWrap does not govern this simulation geometry (the deformable proposal allows the body API only on the geometry itself or its direct parent); ignoring it.",
+    "/World/LeatherWrap/Collision/SimulationSurface: PhysicsDeformableBodyAPI on ancestor /World/LeatherWrap does not govern this simulation geometry (the deformable proposal allows the body API only on the geometry itself or its direct parent); ignoring it.",
+    "/World/LeatherWrap/Collision/SimulationSurface: PhysicsDeformableBodyAPI on ancestor /World/LeatherWrap does not govern this simulation geometry (the deformable proposal allows the body API only on the geometry itself or its direct parent); ignoring it.",
+    "/World/LeatherWrap/Collision/SimulationSurface: PhysicsDeformableBodyAPI on ancestor /World/LeatherWrap does not govern this simulation geometry (the deformable proposal allows the body API only on the geometry itself or its direct parent); ignoring it.",
+    "/World/LeatherWrap/Collision/SimulationSurface: PhysicsDeformableBodyAPI on ancestor /World/LeatherWrap does not govern this simulation geometry (the deformable proposal allows the body API only on the geometry itself or its direct parent); ignoring it.",
+    "/World/LeatherWrap/Collision/SimulationSurface: physics:surfaceThickness has moved off the material and is deprecated; author physics:thicknesses on the simulation geometry with physics:thicknesses:elementType instead.",
+    "/World/LeatherWrap/Collision/SimulationSurface: PhysicsDeformableBodyAPI on ancestor /World/LeatherWrap does not govern this simulation geometry (the deformable proposal allows the body API only on the geometry itself or its direct parent); ignoring it.",
+    "/World/LeatherWrap/Collision/SimulationSurface: surfaceShearStiffness is not applied -- Newton's isotropic cloth membrane makes stretch and shear share one modulus. An anisotropic membrane (e.g. SolverStyle3D's tri_aniso_ke) can honor it; the value is preserved in path_cloth_attrs.",
+    "/World/LeatherWrap/Collision/SimulationSurface: PhysicsDeformableBodyAPI on ancestor /World/LeatherWrap does not govern this simulation geometry (the deformable proposal allows the body API only on the geometry itself or its direct parent); ignoring it.",
+    "/World/LeatherWrap/Collision/SimulationSurface: PhysicsDeformableBodyAPI on ancestor /World/LeatherWrap does not govern this simulation geometry (the deformable proposal allows the body API only on the geometry itself or its direct parent); ignoring it."
+  ],
+  "gravity_integrator": "discrete",
+  "rigid_gravity": "pass",
+  "rigid_solver_warnings": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

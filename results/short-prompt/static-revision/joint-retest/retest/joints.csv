@@ -1,0 +1,8 @@
+id,pipeline,scene,usd_joint,kind,root_added,status,unit,control_max,control_contacts,negative_request,negative_response,negative_residual,negative_excess,negative_effort,negative_contacts,positive_request,positive_response,positive_residual,positive_excess,positive_effort,positive_contacts
+trial-desk-01-Left,trial,desk,/World/headphone_band/Joints/Left,Revolute,False,moved and returned,deg,0.0,4,-35.0,-33.15727,0.65411,0.0,0.19384609,4,35.0,33.15727,0.65411,0.0,0.19384609,4
+trial-desk-01-Right,trial,desk,/World/headphone_band/Joints/Right,Revolute,False,moved and returned,deg,0.0,4,-35.0,-33.15727,0.65411,0.0,0.19384609,4,35.0,33.15727,0.65411,0.0,0.19384609,4
+trial-desk-02-cap,trial,desk,/World/chrome_case/Joints/cap,Revolute,False,"limited travel, return error",deg,0.0,0,-60.0,-36.38674,13.00223,0.0,0.12838499,0,,,,,,
+trial-desk-03-lid,trial,desk,/World/earbud_case_active/Joints/lid,Revolute,False,"limited travel, return error",deg,0.0,0,-8.4,-2.39671,2.08036,0.0,0.0043897,0,60.0,17.11933,14.85975,0.0,0.03135502,0
+trial-desk-04-lid,trial,desk,/World/earbud_case_other/Joints/lid,Revolute,False,"limited travel, return error",deg,0.0,0,-60.0,-17.11933,14.85975,0.0,0.03135502,0,,,,,,
+trial-desk-05-arm1,trial,desk,/World/glasses/Joints/arm1,Revolute,False,moved and returned,deg,0.00693,1,,,,,,,60.0,56.24101,1.55394,0.0,0.19710593,1
+trial-desk-05-arm2,trial,desk,/World/glasses/Joints/arm2,Revolute,False,moved and returned,deg,0.47055,1,-60.0,-56.07305,1.50213,0.0,0.19678999,1,,,,,,

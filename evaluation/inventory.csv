@@ -1,0 +1,30 @@
+id,label,behavior,minimum_moving_joints,grasp,reference_seconds,extent_or_shape,appearance,notes,scope
+desk,Carbon-pattern tabletop,static,0,no,0–34,Broad flat work surface with round/front curved boundary,Dark charcoal fine diagonal weave,Support,include
+riser,Overhead black framed riser,static,0,no,0–3;34,Horizontal translucent panel and square black frame,Black frame with reflective clear upper surface,Include visible desk-mounted structure,include
+document,Document on riser (uncertain),flexible,0,no,0–3;34,Thin flat rectangular sheet or sleeve,White with small dark print,Visible inside framed area; shape and flexible class provisional,excluded (uncertain)
+clear_clip,Clear riser clip (uncertain),static,0,no,26;34,Small clear stepped clamp attached to rail,Clear/translucent,Support accessory,excluded (uncertain)
+organizer,Wood organizer base and upright,static,0,no,0–34,Wide base and rounded upright with peg and slotted top,Warm orange-brown grain,Separate removable parts below,include
+phone_ledge,Removable wide wooden phone ledge,rigid,0,yes,0–2,Wide profiled flat tray with routed lip,Warm brown wood,Handled separately,include
+narrow_stand,Narrow wooden stand panel,rigid,0,yes,28–34,Narrow rounded rectangular panel with slot,Warm brown wood,Handled separately,include
+stand_foot,Narrow stand foot or cleat (uncertain),rigid,0,no,28–32,Small projecting block with notch,Warm brown wood,Mark as component if geometry visibly integrated,excluded (uncertain)
+phone,Smartphone,rigid,0,yes,1–34,Thin rounded rectangular body and screen,Gloss black screen with dark trim,Task prop,include
+headphone_band,Black band with two padded ends,articulated,2,yes,0–4;34,Curved band with two separate padded end pieces,Black and dark gray,Assembly is visible. Exact identity and pivots are inferred.,include
+silver_flat,Flat silver rectangular accessory,rigid,0,yes,0–6,Flat rounded rectangle,Satin pale silver,Clearly visible shape. Exact product identity is uncertain.,include
+open_tin,Dark rectangular shallow case,rigid,0,yes,0–6,Rectangular cavity with thin curved inner silhouette,Dark gray with pale edge,Clearly visible case. Cavity depth is inferred.,include
+dark_insert,Dark narrow piece (uncertain),rigid,0,no,0–6,Thin narrow object by or inside the shallow case,Dark,Mark uncertain if motion cannot distinguish from trim,excluded (uncertain)
+chrome_case,Chrome-and-black rounded accessory,articulated,1,yes,6–9,Rounded chrome housing with dark raised cover,Reflective silver and black,Clearly visible accessory. Hinged behavior is provisional.,include
+chrome_insert,Silver dual-opening component (uncertain),rigid,0,no,5–8,Small rounded silver part with two distinct cavities,Silver with dark holes,Do not duplicate as a free part if same assembly,excluded (uncertain)
+power_bank,White magnetic power bank,rigid,0,yes,0–21,Rounded thin slab with raised circle and alignment mark,White/light gray,Task prop,include
+earbud_case_active,White charging case handled with earbuds,articulated,1,yes,10–19,Rounded case with lid seam and two seating wells,Gloss warm white,Primary opened case,include
+earbud_case_other,Second white earbud case,articulated,1,yes,5–18,Separate rounded white case with visible lid,Gloss warm white,Separate visible case. Joint details are uncertain.,include
+earbud_left,Earbud 1,rigid,0,yes,8–15,Speaker body and short stem,Gloss white with dark port,Separate loose earbud. Handedness is uncertain.,include
+earbud_right,Earbud 2,rigid,0,yes,8–15,Mirrored speaker body and short stem,Gloss white with dark port,Separate loose earbud. Handedness is uncertain.,include
+tracker,White teardrop tag,rigid,0,yes,8–34,Round center on a flat tapered tab,White edge with dark round center,Clearly visible object. Exact product identity is uncertain.,include
+glasses,Black folding sunglasses,articulated,2,yes,20–24,Two dark lenses bridged with folding arms,Black rims and smoke lenses,Two hinge behaviors,include
+glasses_wrap,Black flap pouch,flexible,0,no,22–30,Folded wrap with visible flap or fastening,Matte charcoal,Clearly visible pouch handled with the glasses. Material and stiffness are inferred.,include
+cloth,Light cleaning cloth (uncertain),flexible,0,no,20–24,Thin folded light fabric,Light gray/beige,Partial visibility,excluded (uncertain)
+gray_sleeve,Gray rolled sleeve or pouch (uncertain),flexible,0,no,26–34,Long folded or rolled silhouette,Charcoal gray,Separate visible pouch or sleeve,excluded (uncertain)
+orb,Gold wire ornament,rigid,0,yes,0–34,Wire sphere on slender pedestal,Brass/gold color,Desk accessory,include
+bust,White ornament on round foot,rigid,0,yes,8–34,White sculptural form on round foot,Satin white,Clearly visible ornament. Face details are uncertain.,include
+blue_bottle,Translucent blue desktop container,rigid,0,yes,8–26,Small blue rectangular bottle with cap,Blue translucent,Clearly visible blue container. Exact product identity is uncertain.,include
+placard,Dark rectangular placard (uncertain),rigid,0,no,8–26,Flat dark rectangular card or plaque with pale mark,Charcoal with light detail,Visible left side; identity uncertain,excluded (uncertain)

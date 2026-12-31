@@ -1,0 +1,10 @@
+method,version,reference_objects,present,visual_review_count,visual_close,geometry_close,authored_pass,full_scene_import,full_scene_rigid_step,objects_passing_assigned_interactions,main_raw_passes,clean_centered_passes,joints_passing_both,wrap_vbd,peak_gravity_mm,late_gravity_mm,verified_support_smoke,grasp_targets,main_grasps_pass,main_grasp_trials,wide_grasps_pass,wide_grasp_trials,generation_or_revision_s,material_edit_rounds,distinct_assets_changed,newton_test_s
+Short prompt,"Initial, static checks",21,21,21,14,15,21,pass,pass,6,33,11,0,pass,4225.718,859.585,3,17,32,51,,,332,1,21,302.871
+Short prompt,Static-only revision,21,21,21,15,16,21,pass,pass,6,33,11,0,pass,4225.718,859.585,3,17,32,51,38,68,29,1,2,317.874
+Short prompt,Newton-guided revision,21,21,21,14,15,21,pass,blocked,10,36,13,6,pass,,,0,17,36,51,43,68,29,1,7,235.735
+Longer prompt,"Initial, static checks",21,21,21,17,20,20,pass,pass,8,34,9,4,pass,4224.608,859.684,2,17,31,51,,,389,1,21,273.564
+Longer prompt,Static-only revision,21,21,21,19,20,20,pass,pass,8,34,9,4,pass,4224.608,859.684,2,17,31,51,45,68,34,1,12,288.047
+Longer prompt,Newton-guided revision,21,21,21,17,20,20,pass,pass,10,33,11,7,pass,235.777,2.014,2,17,32,51,45,68,138,1,21,231.981
+Complete pipeline,"Initial, static checks",21,21,21,15,14,20,pass,pass,11,32,10,7,pass,56.678,1.876,2,17,32,51,,,286.7,1,21,254.315
+Complete pipeline,Static-only revision,21,21,21,16,16,21,pass,pass,11,32,10,7,pass,35.024,1.876,3,17,32,51,42,68,41.3,1,6,257.886
+Complete pipeline,Newton-guided revision,21,21,21,15,16,20,pass,pass,12,34,11,7,pass,35.558,1.959,2,17,34,51,44,68,85.9,1,13,288.051

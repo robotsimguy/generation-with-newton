@@ -1,0 +1,8 @@
+id,pipeline,scene,usd_joint,kind,root_added,status,unit,control_max,control_contacts,negative_request,negative_response,negative_residual,negative_excess,negative_effort,negative_contacts,positive_request,positive_response,positive_residual,positive_excess,positive_effort,positive_contacts
+trial-desk-01-LeftSwivel,trial,desk,/World/Modeled/Headphones/LeftSwivel,Revolute,False,moved and returned,deg,0.0,9,-31.5,-31.49999,0.0,0.0,0.00188941,9,49.0,48.99999,0.0,0.0,0.00293909,9
+trial-desk-01-RightSwivel,trial,desk,/World/Modeled/Headphones/RightSwivel,Revolute,False,moved and returned,deg,0.0,9,-31.5,-31.49999,0.0,0.0,0.00188941,9,49.0,48.99999,0.0,0.0,0.00293909,9
+trial-desk-02-Opening,trial,desk,/World/Modeled/ChargingCase/Opening,Revolute,False,moved and returned,deg,0.0,0,-17.5,-17.49999,0.0,0.0,0.00011667,0,60.0,59.99997,0.0,0.0,0.0004,0
+trial-desk-03-Opening,trial,desk,/World/Modeled/SpareCase/Opening,Revolute,False,moved and returned,deg,0.0,0,-60.0,-59.99997,0.0,0.0,0.00028888,0,4.9,4.9,0.0,0.0,2.359e-05,0
+trial-desk-04-LeftOpening,trial,desk,/World/Modeled/Sunglasses/LeftOpening,Revolute,False,moved and returned,deg,0.0,9,-60.0,-59.99997,0.0,0.0,0.00222137,9,2.1,2.1,0.0,0.0,7.775e-05,9
+trial-desk-04-RightOpening,trial,desk,/World/Modeled/Sunglasses/RightOpening,Revolute,False,moved and returned,deg,0.0,9,-2.1,-2.1,0.0,0.0,7.603e-05,9,60.0,59.99997,0.0,0.0,0.00217227,9
+trial-desk-05-Opening,trial,desk,/World/Modeled/ChromeCase/Opening,Revolute,False,moved and returned,deg,0.0,0,-60.0,-59.99997,0.0,0.0,0.0008046,0,4.9,4.9,0.0,0.0,6.571e-05,0

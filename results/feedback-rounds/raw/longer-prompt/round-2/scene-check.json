@@ -1,0 +1,17 @@
+{
+  "import": "pass",
+  "rigid_body_count": 25,
+  "particle_count": 323,
+  "import_warnings": [],
+  "gravity_integrator": "discrete",
+  "rigid_gravity": "pass",
+  "rigid_solver_warnings": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

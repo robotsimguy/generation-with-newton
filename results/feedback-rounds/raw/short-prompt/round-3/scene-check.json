@@ -1,0 +1,9 @@
+{
+  "import": "pass",
+  "rigid_body_count": 24,
+  "particle_count": 462,
+  "import_warnings": [],
+  "gravity_integrator": "discrete",
+  "rigid_gravity": "blocked",
+  "gravity_error": "FatalError('mj_stackAlloc: out of memory, stack overflow at mj_narrowphase, line 3646\\n  max = 39845888, available = 38987104, requested = 51859040, narena = 39845888 (increase <size memory=\"...\"/>)\\n  nefc = 0, ncon = 0')"
+}

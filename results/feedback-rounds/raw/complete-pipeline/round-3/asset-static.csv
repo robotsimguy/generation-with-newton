@@ -1,0 +1,22 @@
+id,label,behavior,paths,visible_parts,materials,extent_mm,colliders,body_count,mass_unspecified,joints,deformable,authored_physics,mapping_notes
+desk,Carbon-pattern tabletop,static,/World/Modeled/Worktop,3,2,1100.0x720.0x504.5,1,0,,,,pass,"Dark woven surface, rounded front edge. Table dimensions estimated from handheld props."
+riser,Overhead black framed riser,static,/World/Modeled/BackShelf,11,2,1030.0x180.0x265.0,11,0,,,,pass,Black upper shelf posts rest on the rear tabletop. Translucent supported panel sits within perimeter rails. Frame 0 and 1063.
+organizer,Wood organizer base and upright,static,/World/Modeled/Organizer,18,3,360.5x262.5x231.0,12,0,,,,pass,Stationary organizer support in the reconstructed desk arrangement. The single-asset shape could be reauthored as portable.
+phone_ledge,Removable wide wooden phone ledge,rigid,/World/Modeled/PhoneShelf,5,2,170.0x96.0x17.5,5,1,,,,pass,"Hand carries rounded wood ledge, phone rests on it by frame 182."
+narrow_stand,Narrow wooden stand panel,rigid,/World/Modeled/SmallWoodStand,4,2,90.61x82.04x112.15,4,1,,,,pass,"Rounded slanted plank held at rear of visibly notched base. Same stand assembly, no separate loose foot. Frame 1063."
+phone,Smartphone,rigid,/World/Modeled/Handset,7,4,148.45x73.2x11.82,1,1,,,,pass,"Gleaming black screen, slim silver metal edge."
+headphone_band,Black band with two padded ends,articulated,/World/Modeled/Headphones,10,4,191.47x133.91x60.5,29,3,,/World/Modeled/Headphones/LeftSwivel;/World/Modeled/Headphones/RightSwivel,,pass,"Twin rounded gray lobes and curved band initially sit at rear right, later hung. Swivel policy inferred."
+silver_flat,Flat silver rectangular accessory,rigid,/World/Modeled/SilverUnit,3,3,83.0x50.5x7.8,1,1,,,,pass,Small silver rounded slab goes under phone shelf. Exact function uncertain.
+open_tin,Dark rectangular shallow case,rigid,/World/Modeled/PartsTin,5,2,86.74x66.74x7.8,5,1,,,,pass,"Silver rim, shallow dark interior and visibly raised edge around interior."
+chrome_case,Chrome-and-black rounded accessory,articulated,/World/Modeled/ChromeCase,21,8,59.72x57.29x39.28,6,2,,/World/Modeled/ChromeCase/Opening,,pass,"Square rounded chrome shell, dark tinted insert and silver circular accent. Hinge inferred."
+power_bank,White magnetic power bank,rigid,/World/Modeled/PowerBank,10,5,103.26x74.78x15.05,1,1,,,,pass,"White rectangular device with charging circle, short dash and fine printed marks."
+earbud_case_active,White charging case handled with earbuds,articulated,/World/Modeled/ChargingCase,19,7,63.89x50.59x54.29,6,2,,/World/Modeled/ChargingCase/Opening,,pass,Observed inserting earbuds into two visible wells.
+earbud_case_other,Second white earbud case,articulated,/World/Modeled/SpareCase,19,7,54.0x43.72x30.65,6,2,,/World/Modeled/SpareCase/Opening,,pass,White case to the left of opened white charging case. Hinge inferred.
+earbud_left,Earbud 1,rigid,/World/Modeled/EarbudL,6,4,26.43x34.45x17.2,3,1,,,,pass,Left of the two loose white stem buds.
+earbud_right,Earbud 2,rigid,/World/Modeled/EarbudR,6,4,32.43x32.37x17.2,3,1,,,,pass,Right of the two loose white stem buds.
+tracker,White teardrop tag,rigid,/World/Modeled/KeyFob,5,2,46.24x67.06x5.14,34,1,,,,pass,The white teardrop has a large central opening and a smaller hanging eyelet. The wooden background remains visible through the large opening in frame 1063.
+glasses,Black folding sunglasses,articulated,/World/Modeled/Sunglasses,15,2,82.87x134.4x25.88,42,3,,/World/Modeled/Sunglasses/LeftOpening;/World/Modeled/Sunglasses/RightOpening,,pass,Two oval dark lenses and foldable temples visible before insertion.
+glasses_wrap,Black flap pouch,flexible,/World/Modeled/GlassesSleeve,5,3,117.78x180.42x14.8,1,0,,,/World/Modeled/GlassesSleeve/Sleeve_curved_front/Sleeve_curved_front,pass,Thin black curved sleeve held open during insertion. Put on desk behind glasses.
+orb,Gold wire ornament,rigid,/World/Modeled/GoldWire,27,1,91.15x91.15x123.76,42,1,,,,pass,Gold circular base and geometric wire crown.
+bust,White ornament on round foot,rigid,/World/Modeled/WhiteStand,11,1,123.69x123.69x136.0,5,1,,,,pass,"Visible unblurred at last frame. A face, neck, foot and broad circular base."
+blue_bottle,Translucent blue desktop container,rigid,/World/Modeled/BlueBottle,27,2,108.94x44.34x24.0,2,1,,,,pass,Slim blue capped container beside white bust. Contents unverified.

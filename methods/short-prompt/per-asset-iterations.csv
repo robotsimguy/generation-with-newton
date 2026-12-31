@@ -1,0 +1,22 @@
+id,authored_baseline,static_branch_rounds_changed,newton_branch_rounds_changed,newton_changes,per_asset_time_s
+desk,yes,1,0,,unmetered
+riser,yes,1,0,,unmetered
+organizer,yes,1,0,,unmetered
+phone_ledge,yes,1,0,,unmetered
+narrow_stand,yes,1,0,,unmetered
+phone,yes,1,0,,unmetered
+headphone_band,yes,1,1,"Remove assumed passive viscous damping from Left, Right | Add matching capsule collision for previously visual-only headband bridge.",unmetered
+silver_flat,yes,0,0,,unmetered
+open_tin,yes,0,0,,unmetered
+chrome_case,yes,1,1,Remove assumed passive viscous damping from cap,unmetered
+power_bank,yes,0,0,,unmetered
+earbud_case_active,yes,0,1,Remove assumed passive viscous damping from lid,unmetered
+earbud_case_other,yes,0,1,Remove assumed passive viscous damping from lid,unmetered
+earbud_left,yes,1,0,,unmetered
+earbud_right,yes,1,0,,unmetered
+tracker,yes,1,0,,unmetered
+glasses,yes,1,1,"Remove assumed passive viscous damping from arm1, arm2 | Add collision along lens rim to resolve sampled visual-pad overlap.",unmetered
+glasses_wrap,yes,0,1,"Move thickness from deprecated material parameter to constant per-surface thickness, same numerical thickness",unmetered
+orb,yes,0,1,Add 80 slender capsule segments over visible meridians and equator. Wire remains open; no filled sphere proxy.,unmetered
+bust,yes,0,0,,unmetered
+blue_bottle,yes,0,0,,unmetered

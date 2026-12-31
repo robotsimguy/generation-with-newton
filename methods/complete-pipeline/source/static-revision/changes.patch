@@ -1,0 +1,114 @@
+--- a/model.py
++++ b/model.py
+@@ -60,7 +60,7 @@
+         a=((u+v)*75)%1
+         b=((u-v)*75)%1
+         direction=np.mod(np.floor((u+v)*75)-np.floor((u-v)*75),2)==0
+-        t=.019+np.where(direction,.017*np.sin(np.pi*a)**2,.016*np.sin(np.pi*b)**2)
++        t=.012+np.where(direction,.028*np.sin(np.pi*a)**2,.025*np.sin(np.pi*b)**2)
+         rgb=np.stack([t*.76,t*.85,t],axis=2)
+     data=np.concatenate([np.clip(rgb,0,1),np.ones((*u.shape,1))],axis=2)
+     img=bpy.data.images.new(style.title()+'Color',width=768,height=768,alpha=False)
+@@ -79,10 +79,10 @@
+ image_tint(wood,'wood')
+ endwood=mat('Amber edge grain',(.37,.145,.043),.36,coat=.28)
+ mat('Wood recessed finish',(.30,.116,.035),.47)
+-image_tint(mat('Carbon twill',(.025,.028,.032),.43),'weave')
++image_tint(mat('Carbon twill',(.025,.028,.032),.51),'weave')
+ mat('Dark anodized frame',(.017,.021,.027),.34,.72)
+-mat('Screen glass',(.004,.007,.012),.105,.15,coat=.65)
+-mat('Polished chrome',(.54,.58,.62),.20,.91)
++mat('Screen glass',(.003,.004,.007),.135,.02,coat=.42)
++mat('Polished chrome',(.52,.55,.59),.16,.94)
+ mat('Soft touch silicone',(.034,.037,.046),.64)
+ mat('Graphite polymer',(.019,.022,.029),.37)
+ mat('White polymer',(.88,.86,.81),.29,coat=.38)
+@@ -274,7 +274,11 @@
+ for x in [-.46,.46]:box('Dark support', (x,.245,-.272),(.035,.037,.465),'Dark anodized frame',bevel=.006)
+ 
+ key('BackShelf')
+-colbox('Raised shelf',(0,.251,.253),(1.03,.176,.025),'Dark anodized frame',bevel=.008)
++for y in [.168,.331]:
++    colbox('Raised shelf steel rail',(0,y,.253),(1.03,.017,.024),'Dark anodized frame',bevel=.003)
++for x in [-.504,.504]:
++    colbox('Raised shelf returned rail',(x,.250,.253),(.022,.155,.024),'Dark anodized frame',bevel=.003)
++colbox('Smoked shelf pane',(0,.250,.253),(1.000,.155,.009),'Smoke tinted acrylic',bevel=.003)
+ for x in [-.464,.464]:
+     for y in [.177,.324]:colbox('Square section leg',(x,y,.123),(.016,.016,.246),'Dark anodized frame',bevel=.002)
+     colbox('Support rail',(x,.250,.017),(.018,.150,.020),'Dark anodized frame')
+@@ -285,17 +289,17 @@
+ for x in [-.175,.175]:colbox('Milled side boundary',(x,-.032,.011),(.010,.255,.021),'Honey walnut veneer')
+ colbox('Lower upright',(-.001,.089,.088),(.359,.018,.176),'Honey walnut veneer',bevel=.004)
+ # Dark opening through the upper right wing, shaped with separate rails.
+-colbox('Raised left panel',(-.104,.089,.187),(.153,.018,.082),'Honey walnut veneer',bevel=.006)
+-colbox('Overhanging upper rail',(.057,.089,.218),(.242,.018,.026),'Honey walnut veneer',bevel=.009)
+-colbox('Slotted lower rail',(.117,.090,.182),(.113,.019,.016),'Honey walnut veneer',bevel=.004)
+-colbox('Upper shoulder',(.013,.089,.185),(.097,.018,.029),'Honey walnut veneer',bevel=.006)
++colbox('Raised left panel',(-.065,.089,.187),(.229,.018,.082),'Honey walnut veneer',bevel=.006)
++colbox('Overhanging upper rail',(.098,.089,.218),(.159,.018,.026),'Honey walnut veneer',bevel=.009)
++colbox('Slotted lower rail',(.110,.090,.181),(.139,.019,.016),'Honey walnut veneer',bevel=.004)
++colbox('Upper shoulder',(.040,.089,.193),(.032,.018,.046),'Honey walnut veneer',bevel=.006)
+ rod('Wood hanging peg',(-.030,.079,.184),(-.030,.042,.184),.0065,'Amber edge grain',collider='convexHull')
+ for x in [.008,.161]:
+     for y in [-.127,-.103]:
+         rod('Small dark screw well',(x,y,.012),(x,y,.0128),.0036,'Wood recessed finish')
+ # Rear brackets carry the phone ledge and do not conceal its removability.
+ for x in [.020,.145]:colbox('Shelf mounting block',(x,.058,.062),(.022,.060,.016),'Amber edge grain')
+-box('Recess grain surface',(.075,-.071,.0119),(.163,.135,.0016),'Wood recessed finish',bevel=.0004)
++box('Recess grain surface',(.075,-.071,.0124),(.163,.135,.0011),'Honey walnut veneer',bevel=.0004)
+ loop('Round routing recess',(-.112,-.095,.013),.008,.008,.001,'Amber edge grain')
+ 
+ key('PhoneShelf')
+@@ -319,7 +323,7 @@
+ key('Headphones')
+ base=body('Band',(0,0,.013),.105)
+ oval=[(.066*cos(a*pi/24),.053*sin(a*pi/24),.049+.004*cos(a*pi/24)) for a in range(24)]
+-path('Curved graphite headband',oval,.0075,'Graphite polymer',base)
++path('Curved graphite headband',oval,.0070,'Graphite polymer',base)
+ path('Headband inner padding',[(x*.96,y*.90,z-.004) for x,y,z in oval[3:-3]],.006,'Headphone fabric',base)
+ for i,(a,b) in enumerate(zip(oval[::2],oval[2::2])):
+     rod(f'Band segment collider {i}',a,b,.005,'Graphite polymer',base,'convexHull')
+--- a/Review.json
++++ b/Review.json
+@@ -19,7 +19,7 @@
+     "frame": 0,
+     "location_m": [
+       0,
+-      0.25,
++      0,
+       0
+     ],
+     "yaw_deg": 0,
+@@ -40,7 +40,7 @@
+     "yaw_deg": 0,
+     "mass_kg": 0.92,
+     "required_behavior": {
+-      "kind": "rigid"
++      "kind": "static"
+     },
+     "note": "Wide shallow tray, near-left bore, upright peg, notched slotted wing."
+   },
+@@ -93,9 +93,9 @@
+     "title": "Dark folding headphones",
+     "frame": 0,
+     "location_m": [
+-      0.232,
+-      0.031,
+-      0
++      0.257,
++      0.013,
++      -0.013
+     ],
+     "yaw_deg": -15,
+     "mass_kg": 0.228,
+@@ -221,8 +221,8 @@
+     "title": "Black flexible glasses sleeve",
+     "frame": 700,
+     "location_m": [
+-      -0.307,
+-      0.047,
++      -0.31,
++      -0.114,
+       0
+     ],
+     "yaw_deg": 76,

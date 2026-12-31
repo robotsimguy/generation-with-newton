@@ -1,0 +1,2 @@
+id,path,triangles,components,unanchored,mass_g,span_mm,pins,tip_count,force_mN,min_rest_edge_mm,tip_100ms_mm,tip_300ms_mm,peak_mm,control_drift_mm,pin_drift_mm,max_abs_edge_strain_pct,screen
+A-desk-01,/World/glasses_wrap/Visual/PouchShell,840,1,0,25.395928058160983,151.99999886213735,63,105,53.669518,4.789220201582666,34.950357488326574,103.91758616939869,175.004702470302,0.002403629357179601,0.0,3.306355065081612,responded

@@ -1,0 +1,328 @@
+{
+  "Worktop": {
+    "title": "Black carbon-pattern tabletop",
+    "frame": 182,
+    "location_m": [
+      0,
+      0,
+      0
+    ],
+    "yaw_deg": 0,
+    "mass_kg": null,
+    "required_behavior": {
+      "kind": "static"
+    },
+    "note": "Dark woven surface, rounded front edge. Table dimensions estimated from handheld props."
+  },
+  "BackShelf": {
+    "title": "Black overhead desk shelf",
+    "frame": 0,
+    "location_m": [
+      0,
+      0.25,
+      0
+    ],
+    "yaw_deg": 0,
+    "mass_kg": null,
+    "required_behavior": {
+      "kind": "static"
+    },
+    "note": "Upper shelf top and rectangular posts over rear edge."
+  },
+  "Organizer": {
+    "title": "Orange wood organizer",
+    "frame": 182,
+    "location_m": [
+      0,
+      0.055,
+      0
+    ],
+    "yaw_deg": 0,
+    "mass_kg": 0.92,
+    "required_behavior": {
+      "kind": "rigid"
+    },
+    "note": "Wide shallow tray, near-left bore, upright peg, notched slotted wing."
+  },
+  "PhoneShelf": {
+    "title": "Removable wood phone shelf",
+    "frame": 0,
+    "location_m": [
+      0.087,
+      0.095,
+      0.07
+    ],
+    "yaw_deg": 0,
+    "mass_kg": 0.072,
+    "required_behavior": {
+      "kind": "rigid"
+    },
+    "note": "Hand carries rounded wood ledge, phone rests on it by frame 182."
+  },
+  "SmallWoodStand": {
+    "title": "Small upright wood stand",
+    "frame": 1063,
+    "location_m": [
+      -0.205,
+      0.084,
+      0
+    ],
+    "yaw_deg": -4,
+    "mass_kg": 0.084,
+    "required_behavior": {
+      "kind": "rigid"
+    },
+    "note": "Second narrow wooden panel and slotted boot revealed near end."
+  },
+  "Handset": {
+    "title": "Black glass smartphone",
+    "frame": 95,
+    "location_m": [
+      0.087,
+      0.095,
+      0.079
+    ],
+    "yaw_deg": 0,
+    "mass_kg": 0.195,
+    "required_behavior": {
+      "kind": "rigid"
+    },
+    "note": "Gleaming black screen, slim silver metal edge."
+  },
+  "Headphones": {
+    "title": "Dark folding headphones",
+    "frame": 0,
+    "location_m": [
+      0.232,
+      0.031,
+      0
+    ],
+    "yaw_deg": -15,
+    "mass_kg": 0.228,
+    "required_behavior": {
+      "kind": "articulated",
+      "joint_type": "revolute",
+      "minimum_joints": 2
+    },
+    "note": "Twin rounded gray lobes and curved band initially sit at rear right, later hung. Swivel policy inferred."
+  },
+  "ChargingCase": {
+    "title": "White charging case",
+    "frame": 430,
+    "location_m": [
+      -0.116,
+      -0.112,
+      0
+    ],
+    "yaw_deg": 8,
+    "mass_kg": 0.045,
+    "required_behavior": {
+      "kind": "articulated",
+      "joint_type": "revolute",
+      "minimum_joints": 1
+    },
+    "note": "Observed inserting earbuds into two visible wells."
+  },
+  "SpareCase": {
+    "title": "Second small white case",
+    "frame": 315,
+    "location_m": [
+      -0.18,
+      -0.092,
+      0
+    ],
+    "yaw_deg": 16,
+    "mass_kg": 0.041,
+    "required_behavior": {
+      "kind": "articulated",
+      "joint_type": "revolute",
+      "minimum_joints": 1
+    },
+    "note": "White case to the left of opened white charging case. Hinge inferred."
+  },
+  "EarbudL": {
+    "title": "Left white earbud",
+    "frame": 0,
+    "location_m": [
+      -0.027,
+      -0.103,
+      0
+    ],
+    "yaw_deg": -15,
+    "mass_kg": 0.0053,
+    "required_behavior": {
+      "kind": "rigid"
+    },
+    "note": "Left of the two loose white stem buds."
+  },
+  "EarbudR": {
+    "title": "Right white earbud",
+    "frame": 0,
+    "location_m": [
+      -0.008,
+      -0.116,
+      0
+    ],
+    "yaw_deg": 55,
+    "mass_kg": 0.0053,
+    "required_behavior": {
+      "kind": "rigid"
+    },
+    "note": "Right of the two loose white stem buds."
+  },
+  "PowerBank": {
+    "title": "White magnetic power bank",
+    "frame": 182,
+    "location_m": [
+      0.054,
+      -0.147,
+      0
+    ],
+    "yaw_deg": -6,
+    "mass_kg": 0.113,
+    "required_behavior": {
+      "kind": "rigid"
+    },
+    "note": "White rectangular device with charging circle, short dash and fine printed marks."
+  },
+  "KeyFob": {
+    "title": "White ring key fob",
+    "frame": 182,
+    "location_m": [
+      -0.112,
+      -0.19,
+      0
+    ],
+    "yaw_deg": -18,
+    "mass_kg": 0.012,
+    "required_behavior": {
+      "kind": "rigid"
+    },
+    "note": "Shape like a white teardrop around a dark disk with eyelet at tip. Later hung on peg."
+  },
+  "Sunglasses": {
+    "title": "Black sunglasses",
+    "frame": 182,
+    "location_m": [
+      -0.295,
+      0.047,
+      0.01
+    ],
+    "yaw_deg": 73,
+    "mass_kg": 0.033,
+    "required_behavior": {
+      "kind": "articulated",
+      "joint_type": "revolute",
+      "minimum_joints": 2
+    },
+    "note": "Two oval dark lenses and foldable temples visible before insertion."
+  },
+  "GlassesSleeve": {
+    "title": "Black flexible glasses sleeve",
+    "frame": 700,
+    "location_m": [
+      -0.307,
+      0.047,
+      0
+    ],
+    "yaw_deg": 76,
+    "mass_kg": 0.027,
+    "required_behavior": {
+      "kind": "deformable",
+      "representation": "surface"
+    },
+    "note": "Thin black curved sleeve held open during insertion. Put on desk behind glasses."
+  },
+  "SilverUnit": {
+    "title": "Flat silver rectangular unit",
+    "frame": 182,
+    "location_m": [
+      0.1,
+      0.044,
+      0.012
+    ],
+    "yaw_deg": 0,
+    "mass_kg": 0.051,
+    "required_behavior": {
+      "kind": "rigid"
+    },
+    "note": "Small silver rounded slab goes under phone shelf. Exact function uncertain."
+  },
+  "ChromeCase": {
+    "title": "Chrome accessory case with dark lid",
+    "frame": 0,
+    "location_m": [
+      0.247,
+      -0.086,
+      0
+    ],
+    "yaw_deg": -10,
+    "mass_kg": 0.051,
+    "required_behavior": {
+      "kind": "articulated",
+      "joint_type": "revolute",
+      "minimum_joints": 1
+    },
+    "note": "Square rounded chrome shell, dark tinted insert and silver circular accent. Hinge inferred."
+  },
+  "PartsTin": {
+    "title": "Gray rectangular open tin",
+    "frame": 0,
+    "location_m": [
+      0.302,
+      -0.182,
+      0
+    ],
+    "yaw_deg": -5,
+    "mass_kg": 0.03,
+    "required_behavior": {
+      "kind": "rigid"
+    },
+    "note": "Silver rim, shallow dark interior and visibly raised edge around interior."
+  },
+  "WhiteStand": {
+    "title": "White bust on a round pedestal",
+    "frame": 1063,
+    "location_m": [
+      -0.452,
+      0.025,
+      0
+    ],
+    "yaw_deg": -16,
+    "mass_kg": 0.21,
+    "required_behavior": {
+      "kind": "rigid"
+    },
+    "note": "Visible unblurred at last frame. A face, neck, foot and broad circular base."
+  },
+  "BlueBottle": {
+    "title": "Translucent blue bottle",
+    "frame": 182,
+    "location_m": [
+      -0.433,
+      -0.1,
+      0
+    ],
+    "yaw_deg": -13,
+    "mass_kg": 0.049,
+    "required_behavior": {
+      "kind": "rigid"
+    },
+    "note": "Slim blue capped container beside white bust. Contents unverified."
+  },
+  "GoldWire": {
+    "title": "Gold wire ornament",
+    "frame": 182,
+    "location_m": [
+      -0.347,
+      0.201,
+      0
+    ],
+    "yaw_deg": 0,
+    "mass_kg": 0.11,
+    "required_behavior": {
+      "kind": "rigid"
+    },
+    "note": "Gold circular base and geometric wire crown."
+  }
+}

@@ -1,0 +1,8 @@
+id,pipeline,scene,usd_joint,kind,root_added,status,unit,control_max,control_contacts,negative_request,negative_response,negative_residual,negative_excess,negative_effort,negative_contacts,positive_request,positive_response,positive_residual,positive_excess,positive_effort,positive_contacts
+trial-desk-01-PadAPivot,trial,desk,/World/OverearBand/Joints/PadAPivot,Revolute,False,moved and returned,deg,0.0,0,-25.2,-24.10211,1.09072,0.0,0.00350078,0,25.2,24.10211,1.09072,0.0,0.00350078,0
+trial-desk-01-PadBPivot,trial,desk,/World/OverearBand/Joints/PadBPivot,Revolute,False,moved and returned,deg,0.0,0,-25.2,-24.10211,1.09072,0.0,0.00350078,0,25.2,24.10211,1.09072,0.0,0.00350078,0
+trial-desk-02-AccessoryHinge,trial,desk,/World/DarkAccessoryCase/Joints/AccessoryHinge,Revolute,False,moved and returned,deg,0.0,0,-60.0,-51.65266,7.95026,0.0,0.00706791,0,,,,,,
+trial-desk-03-Hinge,trial,desk,/World/PrimaryEarbudsCase/Joints/Hinge,Revolute,False,moved and returned,deg,0.0,0,-60.0,-59.52106,0.47881,0.0,0.00029846,0,,,,,,
+trial-desk-04-Hinge,trial,desk,/World/SpareEarbudsCase/Joints/Hinge,Revolute,False,moved and returned,deg,0.0,0,-60.0,-58.99791,1.00099,0.0,0.0002928,0,,,,,,
+trial-desk-05-LeftArmHinge,trial,desk,/World/Sunglasses/Joints/LeftArmHinge,Revolute,False,moved and returned,deg,0.0,1,-60.0,-59.82129,0.04812,0.0,0.04325789,1,,,,,,
+trial-desk-05-RightArmHinge,trial,desk,/World/Sunglasses/Joints/RightArmHinge,Revolute,False,moved and returned,deg,3e-05,1,,,,,,,60.0,59.95186,0.04812,0.0,0.00272018,1

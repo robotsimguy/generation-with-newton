@@ -1,0 +1,22 @@
+id,label,behavior,paths,visible_parts,materials,extent_mm,colliders,body_count,mass_unspecified,joints,deformable,authored_physics,mapping_notes
+desk,Carbon-pattern tabletop,static,/World/desk,1,1,1040.0x710.0x28.0,7,0,,,,pass,
+riser,Overhead black framed riser,static,/World/riser,9,2,929.0x212.5x285.5,9,0,,,,pass,
+organizer,Wood organizer base and upright,static,/World/organizer,15,2,345.0x202.0x226.5,13,0,,,,pass,
+phone_ledge,Removable wide wooden phone ledge,rigid,/World/phone_ledge/base,5,1,178.0x78.0x11.0,5,1,,,,pass,
+narrow_stand,Narrow wooden stand panel,rigid,/World/narrow_stand/base,2,2,76.0x134.0x11.2,1,1,,,,pass,
+phone,Smartphone,rigid,/World/phone/base,8,4,160.8x77.8x9.61,1,1,,,,pass,
+headphone_band,Black band with two padded ends,articulated,/World/headphone_band/base;/World/headphone_band/Left;/World/headphone_band/Right,10,4,205.0x110.0x52.35,12,3,,/World/headphone_band/Joints/Left;/World/headphone_band/Joints/Right,,pass,
+silver_flat,Flat silver rectangular accessory,rigid,/World/silver_flat/base,2,2,79.0x57.0x5.2,1,1,,,,pass,Satin rounded panel observed separately. Product identity uncertain.
+open_tin,Dark rectangular shallow case,rigid,/World/open_tin/base,6,2,84.0x62.0x10.0,5,1,,,,pass,
+chrome_case,Chrome-and-black rounded accessory,articulated,/World/chrome_case/base;/World/chrome_case/cap,5,4,48.0x48.0x29.7,2,2,,/World/chrome_case/Joints/cap,,pass,Dark cap motion and hinge axis inferred.
+power_bank,White magnetic power bank,rigid,/World/power_bank/base,10,5,98.35x67.0x14.65,1,1,,,,pass,
+earbud_case_active,White charging case handled with earbuds,articulated,/World/earbud_case_active/base;/World/earbud_case_active/lid,15,4,60.0x38.88x45.23,6,2,,/World/earbud_case_active/Joints/lid,,pass,
+earbud_case_other,Second white earbud case,articulated,/World/earbud_case_other/base;/World/earbud_case_other/lid,15,4,60.0x24.68x31.8,6,2,,/World/earbud_case_other/Joints/lid,,pass,
+earbud_left,Earbud 1,rigid,/World/earbud_left/base,6,4,18.42x28.43x13.5,3,1,,,,pass,
+earbud_right,Earbud 2,rigid,/World/earbud_right/base,6,4,18.42x28.43x13.5,3,1,,,,pass,
+tracker,White teardrop tag,rigid,/World/tracker/base,4,4,25.0x49.0x5.67,2,1,,,,pass,
+glasses,Black folding sunglasses,articulated,/World/glasses/base;/World/glasses/arm1;/World/glasses/arm2,9,3,134.0x52.0x14.29,5,3,,/World/glasses/Joints/arm1;/World/glasses/Joints/arm2,,pass,
+glasses_wrap,Black flap pouch,flexible,/World/glasses_wrap,4,3,95.0x152.0x37.26,1,0,,,/World/glasses_wrap/Visual/PouchShell,pass,
+orb,Gold wire ornament,rigid,/World/orb/base,14,1,116.4x116.3x168.14,32,1,,,,pass,
+bust,White ornament on round foot,rigid,/World/bust/base,5,1,80.0x80.0x161.49,5,1,,,,pass,Upper ornament is blurred. Head and pedestal silhouette estimated without identity detail.
+blue_bottle,Translucent blue desktop container,rigid,/World/blue_bottle/base,15,2,112.0x25.0x24.6,2,1,,,,pass,

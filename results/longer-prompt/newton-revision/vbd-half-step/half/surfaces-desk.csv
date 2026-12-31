@@ -1,0 +1,2 @@
+id,path,triangles,components,unanchored,mass_g,span_mm,pins,tip_count,force_mN,min_rest_edge_mm,tip_100ms_mm,tip_300ms_mm,peak_mm,control_drift_mm,pin_drift_mm,max_abs_edge_strain_pct,screen
+A-desk-01,/World/LeatherWrap/SimulationSurface,576,1,0,34.00000184774396,162.0005470874441,38,76,71.444756,2.8524858389685854,35.22881597381631,109.71743580786885,186.4732813710644,0.05225239803690679,0.0,4.672394111861378,responded

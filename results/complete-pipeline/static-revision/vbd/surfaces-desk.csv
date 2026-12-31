@@ -1,0 +1,2 @@
+id,path,triangles,components,unanchored,mass_g,span_mm,pins,tip_count,force_mN,min_rest_edge_mm,tip_100ms_mm,tip_300ms_mm,peak_mm,control_drift_mm,pin_drift_mm,max_abs_edge_strain_pct,screen
+A-desk-01,/World/Modeled/GlassesSleeve/Sleeve_curved_front/Sleeve_curved_front,480,1,0,27.000000700354576,165.99999649150277,27,52,47.529247,6.669786804025394,39.14617864434442,107.69305191579386,187.02714905470825,0.3271181713392325,0.0,0.7688210304431564,responded
